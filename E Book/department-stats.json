@@ -1,0 +1,21 @@
+{
+  "CSE / IT / M.TECH / AIDS / AIML": {
+    "visits": 7,
+    "users": {
+      "admin": 7
+    },
+    "books": {
+      "1": 5,
+      "2": 2
+    }
+  },
+  "CSE / IT / M.TECH / AIDS": {
+    "visits": 2,
+    "users": {
+      "admin": 2
+    },
+    "books": {
+      "6": 2
+    }
+  }
+}

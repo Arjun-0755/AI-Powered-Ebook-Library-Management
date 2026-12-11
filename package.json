@@ -1,0 +1,30 @@
+{
+  "name": "unified-library-management-system",
+  "version": "4.0.0",
+  "description": "Unified, Modern, AI-Powered Enterprise Library & E-Book Management System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node tests/test_all_features.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-session": "^1.18.0",
+    "multer": "^1.4.5-lts.1",
+    "uuid": "^9.0.1"
+  },
+  "keywords": [
+    "library",
+    "management",
+    "circulation",
+    "ebooks",
+    "analytics",
+    "ai",
+    "whatsapp"
+  ],
+  "author": "Google DeepMind Advanced Engineering Pair",
+  "license": "ISC"
+}

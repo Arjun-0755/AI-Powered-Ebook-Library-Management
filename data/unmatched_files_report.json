@@ -1,0 +1,69 @@
+{
+  "scanTimestamp": "2026-11-28T05:55:17.779Z",
+  "totalImagesOnDisk": 73,
+  "totalPdfsOnDisk": 181,
+  "matchedImagesCount": 68,
+  "matchedPdfsInBooksCount": 69,
+  "matchedPdfsInDomainRoadmapsCount": 107,
+  "unmatchedImagesCount": 5,
+  "unmatchedPdfsCount": 5,
+  "matchedBooksBreakdown": {
+    "ebooksWithImageAndPdf": 69,
+    "physicalBooksWithImage": 0,
+    "physicalBooksUsingCssFallback": 200
+  },
+  "unmatchedImagesList": [
+    {
+      "filename": "Biomedical Engineering for HIV Prevention Book Image.webp",
+      "path": "uploads/images/Biomedical Engineering for HIV Prevention Book Image.webp",
+      "note": "Alternate or reserved cover asset"
+    },
+    {
+      "filename": "Introduction to Plant Biotechnology book image.webp",
+      "path": "uploads/images/Introduction to Plant Biotechnology book image.webp",
+      "note": "Alternate or reserved cover asset"
+    },
+    {
+      "filename": "Machine Learning Roadmap — Arcadia.html",
+      "path": "uploads/images/Machine Learning Roadmap — Arcadia.html",
+      "note": "Roadmap HTML document"
+    },
+    {
+      "filename": "trans..eie.jpg",
+      "path": "uploads/images/trans..eie.jpg",
+      "note": "Alternate or reserved cover asset"
+    },
+    {
+      "filename": "vlsi ece.jpg",
+      "path": "uploads/images/vlsi ece.jpg",
+      "note": "Alternate or reserved cover asset"
+    }
+  ],
+  "unmatchedPdfsList": [
+    {
+      "filename": "1773413274797-2.-Machine-Learning-Author-Jaydip-Sen.pdf",
+      "path": "uploads/pdfs/1773413274797-2.-Machine-Learning-Author-Jaydip-Sen.pdf",
+      "note": "Archived or extra textbook edition"
+    },
+    {
+      "filename": "1773421692967-deep-learning-algorithms-zoran-gacovski-834.pdf",
+      "path": "uploads/pdfs/1773421692967-deep-learning-algorithms-zoran-gacovski-834.pdf",
+      "note": "Archived or extra textbook edition"
+    },
+    {
+      "filename": "1773421800917-2.-Machine-Learning-Author-Jaydip-Sen.pdf",
+      "path": "uploads/pdfs/1773421800917-2.-Machine-Learning-Author-Jaydip-Sen.pdf",
+      "note": "Archived or extra textbook edition"
+    },
+    {
+      "filename": "analytics_report.pdf",
+      "path": "uploads/pdfs/analytics_report.pdf",
+      "note": "Archived or extra textbook edition"
+    },
+    {
+      "filename": "lecture-notes-on-software-engineering-h-s-behera-k-k-sahu-and-gargi-bhattacharjee.pdf",
+      "path": "uploads/pdfs/lecture-notes-on-software-engineering-h-s-behera-k-k-sahu-and-gargi-bhattacharjee.pdf",
+      "note": "Archived or extra textbook edition"
+    }
+  ]
+}

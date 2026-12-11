@@ -1,0 +1,47 @@
+.venv/
+node_modules/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+*.backup
+data/users.json
+data/chatbot-logs.json
+data/download-history.json
+data/whatsapp-log.json
+E Book/users.json
+E Book/chatbot-logs.json
+E Book/download-history.json
+# User and runtime data
+**/users.json
+**/user-activity.json
+**/chatbot-logs.json
+**/download-history.json
+**/whatsapp-log.json
+**/favorites.json
+**/ratings.json
+**/reading-sessions.json
+**/reading-time.json
+**/recent-books.json
+**/notifications.json
+**/book-requests.json
+**/book-views.json
+**/video-views.json
+data/borrowings.json
+data/fines.json
+data/receipts.json
+data/reservations.json
+data/alerts.json
+data/bookmarks.json
+data/department-visits.json
+data/settings.json
+
+# Uploaded documents
+uploads/pdfs/
+uploads/newspapers/
+E Book/uploads/pdfs/
+E Book/uploads/newspapers/
+
+# Backup files
+*.backup

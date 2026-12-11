@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<!-- saved from url=(0045)http://localhost:5000/domain/machine-learning -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Machine Learning Roadmap — Arcadia</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap');
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --ink:#0e0f14;--ink2:#161820;--ink3:#1e2030;--surface:#242740;
+    --gold:#c9a84c;--gold2:#e8c96a;--gold3:#f5e4a8;
+    --crimson:#c0392b;--green:#4caf50;
+    --text:#f0eeea;--text2:#b8b4aa;--muted:#6b6870;
+    --border:rgba(201,168,76,0.15);--border2:rgba(255,255,255,0.06);
+    --card:#181a28;
+  }
+  body{background:var(--ink);color:var(--text);font-family:'Outfit',sans-serif;min-height:100vh;overflow-x:hidden}
+  ::selection{background:rgba(201,168,76,0.3);color:var(--text)}
+  ::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:var(--ink)}::-webkit-scrollbar-thumb{background:var(--gold);border-radius:3px}
+
+:root{--dc:#6c63ff;--dcd:#4a42d4;--dcg:rgba(108,99,255,0.25)}
+body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(ellipse 60% 50% at 80% 0%,var(--dcg) 0%,transparent 60%),
+             radial-gradient(ellipse 40% 30% at 10% 80%,rgba(201,168,76,.04) 0%,transparent 60%)}
+header{position:sticky;top:0;z-index:200;background:rgba(14,15,20,.95);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:0 32px;height:68px;display:flex;align-items:center;gap:14px}
+.back{color:var(--muted);text-decoration:none;font-size:.86rem;transition:.2s}.back:hover{color:var(--dc)}
+.hdiv{width:1px;height:18px;background:var(--border2)}
+.ptitle{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:600;background:linear-gradient(135deg,var(--dc),var(--gold3));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.domain-page{max-width:1060px;margin:0 auto;padding:40px 32px 100px;position:relative;z-index:1}
+
+/* ── HERO ── */
+.domain-hero{display:flex;gap:40px;align-items:flex-start;margin-bottom:56px}
+.dh-icon-wrap{flex-shrink:0;width:110px;height:110px;background:linear-gradient(135deg,var(--dcg),rgba(255,255,255,.03));
+  border:2px solid var(--dc);border-radius:24px;display:flex;align-items:center;justify-content:center;font-size:4rem;
+  box-shadow:0 0 40px var(--dcg),0 20px 40px rgba(0,0,0,.4)}
+.dh-text{flex:1}
+.dh-pre{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.18em;color:var(--dc);margin-bottom:8px}
+.dh-title{font-family:'Cormorant Garamond',serif;font-size:3rem;font-weight:700;line-height:1.05;margin-bottom:10px}
+.dh-tagline{font-size:1rem;color:var(--text2);margin-bottom:18px;font-style:italic}
+.dh-meta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.dh-pill{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.09);border-radius:50px;font-size:.75rem;color:var(--text2)}
+.dh-pill strong{color:var(--dc)}
+.dh-desc{font-size:.88rem;color:var(--text2);line-height:1.75;max-width:580px}
+.prereq-list{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.prereq{font-size:.7rem;padding:3px 10px;background:rgba(201,168,76,.07);color:var(--gold);border-radius:20px;border:1px solid rgba(201,168,76,.15)}
+
+/* ── SECTION HEADERS ── */
+.sec-title{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:700;margin-bottom:24px;
+  display:flex;align-items:center;gap:14px}
+.sec-title::after{content:'';flex:1;height:1px;background:linear-gradient(to right,var(--dc),transparent);opacity:.3}
+.sec-title span{color:var(--dc)}
+
+/* ── ROADMAP ── */
+.roadmap-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;margin-bottom:56px}
+.phase-card{background:var(--card);border:1px solid var(--border2);border-radius:18px;overflow:hidden;
+  transition:.3s;animation:fadeUp .5s ease both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.phase-card:hover{border-color:var(--dc);box-shadow:0 12px 40px rgba(0,0,0,.4),0 0 0 1px var(--dc)}
+.phase-header{background:linear-gradient(135deg,rgba(255,255,255,.04),rgba(255,255,255,.01));
+  padding:18px 20px;display:flex;align-items:center;gap:13px;border-bottom:1px solid var(--border2)}
+.phase-num{font-size:1.8rem;flex-shrink:0;filter:drop-shadow(0 2px 8px var(--dcg))}
+.phase-info{flex:1}
+.phase-label{font-size:.62rem;text-transform:uppercase;letter-spacing:.12em;color:var(--dc);font-weight:700;margin-bottom:2px}
+.phase-title{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:600}
+.phase-dur{font-size:.65rem;color:var(--muted);white-space:nowrap}
+.phase-topics{padding:12px 16px}
+.topic-item{display:flex;align-items:flex-start;gap:11px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.04)}
+.topic-item:last-child{border:none}
+.topic-dot{width:7px;height:7px;border-radius:50%;background:var(--dc);flex-shrink:0;margin-top:5px;box-shadow:0 0 6px var(--dcg)}
+.topic-body{flex:1}
+.topic-name{font-size:.82rem;font-weight:600;color:var(--text);margin-bottom:2px}
+.topic-desc{font-size:.71rem;color:var(--muted);line-height:1.5}
+
+/* ── BOOKS ── */
+.books-list{display:flex;flex-direction:column;gap:18px}
+.domain-book-card{background:var(--card);border:1px solid var(--border2);border-radius:18px;padding:24px;
+  display:flex;gap:22px;transition:.3s;animation:fadeUp .5s ease both}
+.domain-book-card:hover{border-color:var(--dc);box-shadow:0 12px 40px rgba(0,0,0,.35)}
+.dbc-cover{font-size:3.5rem;flex-shrink:0;width:64px;height:64px;background:linear-gradient(135deg,var(--dcg),rgba(255,255,255,.02));
+  border-radius:14px;display:flex;align-items:center;justify-content:center;border:1px solid var(--border2)}
+.dbc-body{flex:1;min-width:0}
+.dbc-phase-tag{display:inline-block;padding:3px 10px;background:rgba(255,255,255,.05);color:var(--dc);
+  border-radius:20px;font-size:.62rem;font-weight:700;letter-spacing:.06em;margin-bottom:7px;border:1px solid var(--dc)33}
+.dbc-title{font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-weight:700;margin-bottom:4px;color:var(--text)}
+.dbc-author{font-size:.75rem;color:var(--muted);font-style:italic;margin-bottom:9px}
+.dbc-desc{font-size:.83rem;color:var(--text2);line-height:1.7;margin-bottom:10px}
+.dbc-tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.dbc-tag{font-size:.62rem;padding:2px 8px;background:rgba(255,255,255,.05);color:var(--muted);border-radius:20px}
+
+/* PDF ACTIONS */
+.book-pdf-actions{display:flex;gap:9px;flex-wrap:wrap}
+.bpdf-btn{display:inline-flex;align-items:center;gap:6px;padding:9px 18px;border-radius:10px;
+  font-family:'Outfit',sans-serif;font-size:.79rem;font-weight:600;text-decoration:none;cursor:pointer;border:none;transition:.25s}
+.bpdf-btn.read{background:linear-gradient(135deg,var(--dc),var(--dcd));color:#fff;box-shadow:0 4px 14px var(--dcg)}
+.bpdf-btn.read:hover{transform:translateY(-2px);box-shadow:0 8px 22px var(--dcg)}
+.bpdf-btn.dl{background:rgba(255,255,255,.07);color:var(--text2);border:1px solid var(--border2)}
+.bpdf-btn.dl:hover{background:rgba(255,255,255,.12);color:var(--text)}
+.bpdf-btn.upload{background:linear-gradient(135deg,var(--dc),var(--dcd));color:#fff;box-shadow:0 4px 14px var(--dcg)}
+.bpdf-btn.upload:hover{transform:translateY(-2px)}
+.pdf-upload-form{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 14px;
+  background:rgba(255,255,255,.03);border:1px dashed rgba(255,255,255,.1);border-radius:11px}
+.pdf-upload-label{display:flex;align-items:center;gap:8px;cursor:pointer}
+.pdf-upload-label input[type=file]{display:none}
+.pdf-upload-text{font-size:.78rem;color:var(--text2);padding:6px 13px;background:rgba(255,255,255,.06);
+  border-radius:8px;border:1px solid var(--border2);transition:.2s}
+.pdf-upload-text:hover{border-color:var(--dc)}
+.no-pdf-msg{font-size:.78rem;color:var(--muted);padding:10px 14px;background:rgba(255,255,255,.02);
+  border-radius:9px;border:1px dashed rgba(255,255,255,.06)}
+
+@media(max-width:700px){.domain-hero{flex-direction:column;align-items:center;text-align:center}.dh-meta,.prereq-list{justify-content:center}.domain-page{padding:24px 16px 80px}.roadmap-grid{grid-template-columns:1fr}.domain-book-card{flex-direction:column}.dh-title{font-size:2rem}}
+</style></head><body>
+<header>
+  <a class="back" href="http://localhost:5000/domains">← All Domains</a><div class="hdiv"></div>
+  <span class="ptitle">🤖 Machine Learning</span>
+</header>
+
+<div class="domain-page">
+
+  <!-- HERO -->
+  <div class="domain-hero">
+    <div class="dh-icon-wrap">🤖</div>
+    <div class="dh-text">
+      <div class="dh-pre">CSE Learning Domain</div>
+      <div class="dh-title">Machine Learning</div>
+      <div class="dh-tagline">From data to intelligence — master the art of teaching machines</div>
+      <div class="dh-meta">
+        <div class="dh-pill">⏱ <strong>6–8 months</strong></div>
+        <div class="dh-pill">📊 <strong>Intermediate to Advanced</strong></div>
+        <div class="dh-pill">📚 <strong>8 Books</strong></div>
+        <div class="dh-pill">🗺 <strong>4 Phases</strong></div>
+      </div>
+      <div class="dh-desc">A complete learning path to become proficient in Machine Learning, covering mathematics, algorithms, and real-world deployment.</div>
+      <div class="prereq-list"><span class="prereq">✓ Basic Python</span><span class="prereq">✓ High School Math</span><span class="prereq">✓ Statistics fundamentals</span></div>
+    </div>
+  </div>
+
+  <!-- ROADMAP -->
+  <div class="sec-title">🗺 Learning <span>Roadmap</span></div>
+  <div class="roadmap-grid">
+    <div class="phase-card" style="animation-delay:0s">
+      <div class="phase-header">
+        <div class="phase-num">🧱</div>
+        <div class="phase-info">
+          <div class="phase-label">Phase 1</div>
+          <div class="phase-title">Foundations</div>
+        </div>
+        <div class="phase-dur">⏱ 4–6 weeks</div>
+      </div>
+      <div class="phase-topics">
+      <div class="topic-item">
+        <div class="topic-dot"></div>
+        <div class="topic-body">
+          <div class="topic-name">Python for Data Science</div>
+          <div class="topic-desc">NumPy, Pandas, Matplotlib, Seaborn</div>
+        </div>
+      </div>
+      <div class="topic-item">
+        <div class="topic-dot"></div>
+        <div class="topic-body">
+          <div class="topic-name">Linear Algebra</div>
+          <div class="topic-desc">Vectors, matrices, eigenvalues, dot products</div>
+        </div>
+      </div>
+      <div class="topic-item">
+        <div class="topic-dot"></div>
+        <div class="topic-body">
+          <div class="topic-name">Statistics &amp; Probability</div>
+          <div class="topic-desc">Distributions, hypothesis testing, Bayes theorem</div>
+        </div>
+      </div>
+      <div class="topic-item">
+        <div class="topic-dot"></div>
+        <div class="topic-body">
+          <div class="topic-name">Calculus Basics</div>
+          <div class="topic-desc">Derivatives, gradients, chain rule</div>
+        </div>
+      </div></div>
+    </div>
+    <div class="phase-card" style="animation-delay:0.1s">
+      <div class="phase-header">
+        <div class="phase-num">⚙️</div>
+        <div class="phase-info">
+          <div class="phase-label">Phase 2</div>
+          <div class="phase-title">Core ML Algorithms</div>
+        </div>
+        <div class="phase-dur">⏱ 6–8 weeks</div>
+      </div>
+      <div class="phase-topics">
+      <div class="topic-item">
+        <div class="topic-dot"></div>
+        <div class="topic-body">
+          <div class="topic-name">Supervised Learning</div>
+          <div class="topic-desc">Linear &amp; logistic regression, SVMs, decision trees</div>
+        </div>
+      </div>
+      <div class="topic-item">
+        <div class="topic-dot"></div>
+        <div class="topic-body">
+          <div class="topic-name">Unsupervised Learning</div>
+          <div class="topic-desc">K-means, DBSCAN, PCA, dimensionality reduction</div>
+        </div>
+      </div>
+      <div class="topic-item">
+        <div class="topic-dot"></div>
+        <div class="topic-body">
+          <div class="topic-name">Ensemble Methods</div>
+          <div class="topic-desc">Random forests, boosting, bagging, XGBoost</div>
+        </div>
+      </div>
+      <div class="topic-item">
+        <div class="topic-dot"></div>
+        <div class="topic-body">
+          <div class="topic-name">Model Evaluation</div>
+          <div class="topic-desc">Cross-validation, bias-variance, metrics (ROC, AUC)</div>
+        </div>
+      </div></div>
+    </div>
+    <div class="phase-card" style="animation-delay:0.2s">
+      <div class="phase-header">
+        <div class="phase-num">🧠</div>
+        <div class="phase-info">
+          <div class="phase-label">Phase 3</div>
+          <div class="phase-title">Deep Learning</div>
+        </div>
+        <div class="phase-dur">⏱ 6–8 weeks</div>
+      </div>
+      <div class="phase-topics">
+      <div class="topic-item">
+        <div class="topic-dot"></div>
+        <div class="topic-body">
+          <div class="topic-name">Neural Networks</div>
+          <div class="topic-desc">Perceptrons, backpropagation, activation functions</div>
+        </div>
+      </div>
+      <div class="topic-item">
+        <div class="topic-dot"></div>
+        <div class="topic-body">
+          <div class="topic-name">CNNs</div>
+          <div class="topic-desc">Convolutional layers, pooling, image classification</div>
+        </div>
+      </div>
+      <div class="topic-item">
+        <div class="topic-dot"></div>
+        <div class="topic-body">
+          <div class="topic-name">RNNs &amp; LSTMs</div>
+          <div class="topic-desc">Sequence models, time-series, NLP basics</div>
+        </div>
+      </div>
+      <div class="topic-item">
+        <div class="topic-dot"></div>
+        <div class="topic-body">
+          <div class="topic-name">Frameworks</div>
+          <div class="topic-desc">TensorFlow, PyTorch, Keras</div>
+        </div>
+      </div></div>
+    </div>
+    <div class="phase-card" style="animation-delay:0.30000000000000004s">
+      <div class="phase-header">
+        <div class="phase-num">🚀</div>
+        <div class="phase-info">
+          <div class="phase-label">Phase 4</div>
+          <div class="phase-title">Advanced &amp; Deployment</div>
+        </div>
+        <div class="phase-dur">⏱ 4–6 weeks</div>
+      </div>
+      <div class="phase-topics">
+      <div class="topic-item">
+        <div class="topic-dot"></div>
+        <div class="topic-body">
+          <div class="topic-name">NLP &amp; Transformers</div>
+          <div class="topic-desc">BERT, GPT, attention mechanism, fine-tuning</div>
+        </div>
+      </div>
+      <div class="topic-item">
+        <div class="topic-dot"></div>
+        <div class="topic-body">
+          <div class="topic-name">Reinforcement Learning</div>
+          <div class="topic-desc">Q-learning, policy gradients, reward design</div>
+        </div>
+      </div>
+      <div class="topic-item">
+        <div class="topic-dot"></div>
+        <div class="topic-body">
+          <div class="topic-name">MLOps &amp; Deployment</div>
+          <div class="topic-desc">Docker, FastAPI, model serving, monitoring</div>
+        </div>
+      </div>
+      <div class="topic-item">
+        <div class="topic-dot"></div>
+        <div class="topic-body">
+          <div class="topic-name">Projects &amp; Portfolio</div>
+          <div class="topic-desc">End-to-end ML projects, Kaggle competitions</div>
+        </div>
+      </div></div>
+    </div></div>
+
+  <!-- BOOKS -->
+  <div class="sec-title">📚 Recommended <span>Books</span></div>
+  <div class="books-list">
+    <div class="domain-book-card" style="animation-delay:0s">
+      <div class="dbc-cover">📘</div>
+      <div class="dbc-body">
+        <div class="dbc-phase-tag">Phase 2 — Core Algorithms</div>
+        <div class="dbc-title">Machine Learning</div>
+        <div class="dbc-author">by Tom M. Mitchell · 1997</div>
+        <div class="dbc-desc">The classic foundational textbook covering all core ML algorithms, supervised and unsupervised learning, and the theoretical underpinnings of intelligent systems.</div>
+        <div class="dbc-tags"><span class="dbc-tag">#algorithms</span><span class="dbc-tag">#supervised-learning</span><span class="dbc-tag">#theory</span></div>
+        <div class="book-pdf-actions">
+           <a class="bpdf-btn read" href="http://localhost:5000/view/1773469405978-2.-Machine-Learning-Author-Jaydip-Sen.pdf" target="_blank">📖 Read Online</a>
+           <a class="bpdf-btn dl" href="http://localhost:5000/download/1773469405978-2.-Machine-Learning-Author-Jaydip-Sen.pdf">⬇ Download</a>
+         </div>
+      </div>
+    </div>
+    <div class="domain-book-card" style="animation-delay:0.07s">
+      <div class="dbc-cover">📗</div>
+      <div class="dbc-body">
+        <div class="dbc-phase-tag">Phase 3 — Deep Learning</div>
+        <div class="dbc-title">Deep Learning Algorithms</div>
+        <div class="dbc-author">by Ian Goodfellow, Yoshua Bengio, Aaron Courville · 2016</div>
+        <div class="dbc-desc">The definitive guide to deep learning, covering neural network architectures, optimization, CNNs, RNNs, and advanced topics including generative models.</div>
+        <div class="dbc-tags"><span class="dbc-tag">#neural-networks</span><span class="dbc-tag">#deep-learning</span><span class="dbc-tag">#CNN</span><span class="dbc-tag">#RNN</span></div>
+        <div class="book-pdf-actions">
+           <a class="bpdf-btn read" href="http://localhost:5000/view/1773469493128-1773421692967-deep-learning-algorithms-zoran-gacovski-834.pdf" target="_blank">📖 Read Online</a>
+           <a class="bpdf-btn dl" href="http://localhost:5000/download/1773469493128-1773421692967-deep-learning-algorithms-zoran-gacovski-834.pdf">⬇ Download</a>
+         </div>
+      </div>
+    </div>
+    <div class="domain-book-card" style="animation-delay:0.14s">
+      <div class="dbc-cover">📙</div>
+      <div class="dbc-body">
+        <div class="dbc-phase-tag">Phase 3 — Deep Learning</div>
+        <div class="dbc-title">A Brief Introduction to Neural Networks</div>
+        <div class="dbc-author">by David Kriesel · 2014</div>
+        <div class="dbc-desc">A beginner-friendly introduction to neural networks, explaining artificial neurons, perceptrons, multilayer networks, and backpropagation clearly.</div>
+        <div class="dbc-tags"><span class="dbc-tag">#neural-networks</span><span class="dbc-tag">#beginner</span><span class="dbc-tag">#backpropagation</span></div>
+        <div class="book-pdf-actions">
+           <a class="bpdf-btn read" href="http://localhost:5000/view/1773469819181-69.-A-Brief-Introduction-to-Neural-Networks-Author-David-Kriesel.pdf" target="_blank">📖 Read Online</a>
+           <a class="bpdf-btn dl" href="http://localhost:5000/download/1773469819181-69.-A-Brief-Introduction-to-Neural-Networks-Author-David-Kriesel.pdf">⬇ Download</a>
+         </div>
+      </div>
+    </div>
+    <div class="domain-book-card" style="animation-delay:0.21000000000000002s">
+      <div class="dbc-cover">📕</div>
+      <div class="dbc-body">
+        <div class="dbc-phase-tag">Phase 4 — Advanced</div>
+        <div class="dbc-title">Algorithms for Decision Making</div>
+        <div class="dbc-author">by Mykel J. Kochenderfer, Tim A. Wheeler · 2019</div>
+        <div class="dbc-desc">Covers probabilistic models, Markov decision processes, and reinforcement learning algorithms for building intelligent decision-making systems.</div>
+        <div class="dbc-tags"><span class="dbc-tag">#reinforcement-learning</span><span class="dbc-tag">#decision-making</span><span class="dbc-tag">#MDP</span></div>
+        <div class="book-pdf-actions">
+           <a class="bpdf-btn read" href="http://localhost:5000/view/1773469564443-algorithms-for-decision-making-mykel-j-kochenderfer-tim-a-wheeler-kyle-h-wray-607.pdf" target="_blank">📖 Read Online</a>
+           <a class="bpdf-btn dl" href="http://localhost:5000/download/1773469564443-algorithms-for-decision-making-mykel-j-kochenderfer-tim-a-wheeler-kyle-h-wray-607.pdf">⬇ Download</a>
+         </div>
+      </div>
+    </div>
+    <div class="domain-book-card" style="animation-delay:0.28s">
+      <div class="dbc-cover">📒</div>
+      <div class="dbc-body">
+        <div class="dbc-phase-tag">Phase 3 — Deep Learning</div>
+        <div class="dbc-title">The Little Book of Deep Learning</div>
+        <div class="dbc-author">by François Fleuret · 2021</div>
+        <div class="dbc-desc">A concise, precise reference covering all key deep learning concepts — ideal as a companion throughout your ML journey.</div>
+        <div class="dbc-tags"><span class="dbc-tag">#deep-learning</span><span class="dbc-tag">#reference</span><span class="dbc-tag">#concise</span></div>
+        <div class="book-pdf-actions">
+           <a class="bpdf-btn read" href="http://localhost:5000/view/1773469907304-51.-The-Little-Book-of-Deep-Learning-Author-Fran-ois-Fleuret.pdf" target="_blank">📖 Read Online</a>
+           <a class="bpdf-btn dl" href="http://localhost:5000/download/1773469907304-51.-The-Little-Book-of-Deep-Learning-Author-Fran-ois-Fleuret.pdf">⬇ Download</a>
+         </div>
+      </div>
+    </div>
+    <div class="domain-book-card" style="animation-delay:0.35000000000000003s">
+      <div class="dbc-cover">📔</div>
+      <div class="dbc-body">
+        <div class="dbc-phase-tag">Phase 4 — Advanced</div>
+        <div class="dbc-title">Natural Language Processing with Python</div>
+        <div class="dbc-author">by Steven Bird, Ewan Klein, Edward Loper · 2009</div>
+        <div class="dbc-desc">The essential guide to NLP using Python, covering text processing, tokenization, parsing, sentiment analysis, and modern NLP techniques.</div>
+        <div class="dbc-tags"><span class="dbc-tag">#NLP</span><span class="dbc-tag">#text-processing</span><span class="dbc-tag">#Python</span></div>
+        <div class="book-pdf-actions">
+           <a class="bpdf-btn read" href="http://localhost:5000/view/1773469806489-76.-Natural-Language-Processing-Author-Jacob-Eisenstein.pdf" target="_blank">📖 Read Online</a>
+           <a class="bpdf-btn dl" href="http://localhost:5000/download/1773469806489-76.-Natural-Language-Processing-Author-Jacob-Eisenstein.pdf">⬇ Download</a>
+         </div>
+      </div>
+    </div>
+    <div class="domain-book-card" style="animation-delay:0.42000000000000004s">
+      <div class="dbc-cover">📓</div>
+      <div class="dbc-body">
+        <div class="dbc-phase-tag">Phase 1 — Foundations</div>
+        <div class="dbc-title">The Handbook of Data Analysis</div>
+        <div class="dbc-author">by Melissa A. Hardy, Alan Bryman · 2004</div>
+        <div class="dbc-desc">Comprehensive reference for data analysis methods including statistics, regression, multivariate analysis, and data visualization for ML pipelines.</div>
+        <div class="dbc-tags"><span class="dbc-tag">#statistics</span><span class="dbc-tag">#data-analysis</span><span class="dbc-tag">#foundations</span></div>
+        <div class="book-pdf-actions">
+           <a class="bpdf-btn read" href="http://localhost:5000/view/1773469655920-the-handbook-of-data-analysis-melissa-hardy-and-alan-bryman%20(1).pdf" target="_blank">📖 Read Online</a>
+           <a class="bpdf-btn dl" href="http://localhost:5000/download/1773469655920-the-handbook-of-data-analysis-melissa-hardy-and-alan-bryman%20(1).pdf">⬇ Download</a>
+         </div>
+      </div>
+    </div>
+    <div class="domain-book-card" style="animation-delay:0.49000000000000005s">
+      <div class="dbc-cover">📚</div>
+      <div class="dbc-body">
+        <div class="dbc-phase-tag">Phase 4 — Deployment</div>
+        <div class="dbc-title">Fundamentals of Big Data Analytics</div>
+        <div class="dbc-author">by Srinivasan Parthasarathy · 2018</div>
+        <div class="dbc-desc">Learn large-scale data processing with Hadoop, MapReduce, distributed computing, and analytics pipelines — essential for production ML systems.</div>
+        <div class="dbc-tags"><span class="dbc-tag">#big-data</span><span class="dbc-tag">#Hadoop</span><span class="dbc-tag">#analytics</span></div>
+        <div class="book-pdf-actions">
+           <a class="bpdf-btn read" href="http://localhost:5000/view/1773469689852-fundamentals-of-big-data-analytics-rudolf-mathar.pdf" target="_blank">📖 Read Online</a>
+           <a class="bpdf-btn dl" href="http://localhost:5000/download/1773469689852-fundamentals-of-big-data-analytics-rudolf-mathar.pdf">⬇ Download</a>
+         </div>
+      </div>
+    </div></div>
+
+</div>
+</body></html>

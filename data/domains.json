@@ -1,0 +1,528 @@
+{
+  "Machine Learning": {
+    "description": "Master machine learning from fundamentals to advanced topics including supervised learning, unsupervised learning, neural networks, and deep learning.",
+    "icon": "🤖",
+    "color": "#4a90e2",
+    "roadmap": [
+      {
+        "stage": 1,
+        "title": "Mathematics Foundation",
+        "topics": [
+          "Linear Algebra",
+          "Calculus",
+          "Probability",
+          "Statistics"
+        ],
+        "duration": "4-6 weeks"
+      },
+      {
+        "stage": 2,
+        "title": "Programming Fundamentals",
+        "topics": [
+          "Python Basics",
+          "NumPy",
+          "Pandas",
+          "Matplotlib"
+        ],
+        "duration": "3-4 weeks"
+      },
+      {
+        "stage": 3,
+        "title": "Core ML Algorithms",
+        "topics": [
+          "Regression",
+          "Classification",
+          "Clustering",
+          "Dimensionality Reduction"
+        ],
+        "duration": "6-8 weeks"
+      },
+      {
+        "stage": 4,
+        "title": "Advanced ML",
+        "topics": [
+          "Ensemble Methods",
+          "SVM",
+          "Decision Trees",
+          "Random Forests"
+        ],
+        "duration": "4-6 weeks"
+      },
+      {
+        "stage": 5,
+        "title": "Deep Learning",
+        "topics": [
+          "Neural Networks",
+          "CNNs",
+          "RNNs",
+          "Transformers"
+        ],
+        "duration": "8-10 weeks"
+      },
+      {
+        "stage": 6,
+        "title": "MLOps & Deployment",
+        "topics": [
+          "Model Deployment",
+          "Docker",
+          "MLflow",
+          "CI/CD for ML"
+        ],
+        "duration": "4-6 weeks"
+      }
+    ],
+    "books": [
+      {
+        "title": "Introduction to Machine Learning",
+        "author": "Tom M. Mitchell",
+        "year": "1997",
+        "description": "Classic introduction to ML concepts and algorithms."
+      },
+      {
+        "title": "Pattern Recognition and Machine Learning",
+        "author": "Christopher Bishop",
+        "year": "2006",
+        "description": "Comprehensive coverage of pattern recognition and ML techniques."
+      },
+      {
+        "title": "The Elements of Statistical Learning",
+        "author": "Hastie, Tibshirani, Friedman",
+        "year": "2009",
+        "description": "Statistical learning theory and applications."
+      },
+      {
+        "title": "Deep Learning",
+        "author": "Ian Goodfellow, Yoshua Bengio, Aaron Courville",
+        "year": "2016",
+        "description": "The definitive textbook on deep learning."
+      },
+      {
+        "title": "Machine Learning Yearning",
+        "author": "Andrew Ng",
+        "year": "2018",
+        "description": "Practical strategies for ML project success."
+      }
+    ]
+  },
+  "Web Development": {
+    "description": "Complete web development path covering frontend, backend, databases, and modern frameworks.",
+    "icon": "🌐",
+    "color": "#e34c26",
+    "roadmap": [
+      {
+        "stage": 1,
+        "title": "HTML & CSS Fundamentals",
+        "topics": [
+          "HTML5",
+          "CSS3",
+          "Responsive Design",
+          "Flexbox/Grid"
+        ],
+        "duration": "3-4 weeks"
+      },
+      {
+        "stage": 2,
+        "title": "JavaScript Core",
+        "topics": [
+          "ES6+",
+          "DOM Manipulation",
+          "Async/Await",
+          "APIs"
+        ],
+        "duration": "4-6 weeks"
+      },
+      {
+        "stage": 3,
+        "title": "Frontend Frameworks",
+        "topics": [
+          "React.js",
+          "State Management",
+          "Routing",
+          "Hooks"
+        ],
+        "duration": "6-8 weeks"
+      },
+      {
+        "stage": 4,
+        "title": "Backend Development",
+        "topics": [
+          "Node.js",
+          "Express.js",
+          "REST APIs",
+          "Authentication"
+        ],
+        "duration": "5-7 weeks"
+      },
+      {
+        "stage": 5,
+        "title": "Databases",
+        "topics": [
+          "SQL",
+          "MongoDB",
+          "Database Design",
+          "ORM/ODM"
+        ],
+        "duration": "3-4 weeks"
+      },
+      {
+        "stage": 6,
+        "title": "DevOps & Deployment",
+        "topics": [
+          "Git",
+          "Docker",
+          "Cloud Deployment",
+          "CI/CD"
+        ],
+        "duration": "4-5 weeks"
+      }
+    ],
+    "books": [
+      {
+        "title": "Eloquent JavaScript",
+        "author": "Marijn Haverbeke",
+        "year": "2018",
+        "description": "Modern introduction to JavaScript programming."
+      },
+      {
+        "title": "You Don't Know JS",
+        "author": "Kyle Simpson",
+        "year": "2015",
+        "description": "Deep dive into JavaScript core mechanics."
+      },
+      {
+        "title": "Learning React",
+        "author": "Alex Banks, Eve Porcello",
+        "year": "2020",
+        "description": "Practical React development guide."
+      },
+      {
+        "title": "Node.js Design Patterns",
+        "author": "Mario Casciaro",
+        "year": "2020",
+        "description": "Advanced Node.js patterns and practices."
+      },
+      {
+        "title": "Web Development with Node and Express",
+        "author": "Ethan Brown",
+        "year": "2019",
+        "description": "Full-stack web development using Node.js and Express."
+      }
+    ]
+  },
+  "Cloud Computing": {
+    "description": "Comprehensive cloud computing path covering AWS, Azure, GCP, and cloud architecture.",
+    "icon": "☁️",
+    "color": "#f9a61a",
+    "roadmap": [
+      {
+        "stage": 1,
+        "title": "Cloud Fundamentals",
+        "topics": [
+          "Cloud Concepts",
+          "Virtualization",
+          "IaaS/PaaS/SaaS",
+          "Cloud Models"
+        ],
+        "duration": "2-3 weeks"
+      },
+      {
+        "stage": 2,
+        "title": "AWS Core Services",
+        "topics": [
+          "EC2",
+          "S3",
+          "VPC",
+          "IAM",
+          "Lambda"
+        ],
+        "duration": "5-6 weeks"
+      },
+      {
+        "stage": 3,
+        "title": "Azure Fundamentals",
+        "topics": [
+          "Azure VMs",
+          "Storage",
+          "Azure Functions",
+          "Active Directory"
+        ],
+        "duration": "4-5 weeks"
+      },
+      {
+        "stage": 4,
+        "title": "Google Cloud Platform",
+        "topics": [
+          "Compute Engine",
+          "Cloud Storage",
+          "BigQuery",
+          "Kubernetes"
+        ],
+        "duration": "4-5 weeks"
+      },
+      {
+        "stage": 5,
+        "title": "DevOps & Containers",
+        "topics": [
+          "Docker",
+          "Kubernetes",
+          "Jenkins",
+          "Terraform"
+        ],
+        "duration": "5-6 weeks"
+      },
+      {
+        "stage": 6,
+        "title": "Cloud Architecture",
+        "topics": [
+          "High Availability",
+          "Security",
+          "Cost Optimization",
+          "Disaster Recovery"
+        ],
+        "duration": "4-5 weeks"
+      }
+    ],
+    "books": [
+      {
+        "title": "AWS Certified Solutions Architect",
+        "author": "Ben Piper, David Clinton",
+        "year": "2021",
+        "description": "Complete AWS certification guide."
+      },
+      {
+        "title": "Cloud Computing: Concepts, Technology & Architecture",
+        "author": "Thomas Erl",
+        "year": "2013",
+        "description": "Comprehensive cloud architecture principles."
+      },
+      {
+        "title": "Azure for Architects",
+        "author": "Ritesh Modi",
+        "year": "2020",
+        "description": "Designing scalable Azure solutions."
+      },
+      {
+        "title": "Kubernetes Up and Running",
+        "author": "Kelsey Hightower",
+        "year": "2019",
+        "description": "Practical Kubernetes deployment guide."
+      },
+      {
+        "title": "The Phoenix Project",
+        "author": "Gene Kim",
+        "year": "2013",
+        "description": "DevOps principles through storytelling."
+      }
+    ]
+  },
+  "Cybersecurity": {
+    "description": "Complete cybersecurity path covering network security, ethical hacking, cryptography, and security operations.",
+    "icon": "🔒",
+    "color": "#dc3545",
+    "roadmap": [
+      {
+        "stage": 1,
+        "title": "Networking Fundamentals",
+        "topics": [
+          "TCP/IP",
+          "OSI Model",
+          "Network Protocols",
+          "Subnetting"
+        ],
+        "duration": "3-4 weeks"
+      },
+      {
+        "stage": 2,
+        "title": "Security Basics",
+        "topics": [
+          "CIA Triad",
+          "Authentication",
+          "Access Control",
+          "Security Policies"
+        ],
+        "duration": "3-4 weeks"
+      },
+      {
+        "stage": 3,
+        "title": "Ethical Hacking",
+        "topics": [
+          "Penetration Testing",
+          "Vulnerability Assessment",
+          "Metasploit",
+          "Burp Suite"
+        ],
+        "duration": "6-8 weeks"
+      },
+      {
+        "stage": 4,
+        "title": "Network Security",
+        "topics": [
+          "Firewalls",
+          "IDS/IPS",
+          "VPNs",
+          "Wireshark"
+        ],
+        "duration": "5-6 weeks"
+      },
+      {
+        "stage": 5,
+        "title": "Cryptography",
+        "topics": [
+          "Encryption",
+          "PKI",
+          "Hashing",
+          "Digital Signatures"
+        ],
+        "duration": "4-5 weeks"
+      },
+      {
+        "stage": 6,
+        "title": "Security Operations",
+        "topics": [
+          "SIEM",
+          "Incident Response",
+          "Forensics",
+          "Compliance"
+        ],
+        "duration": "5-6 weeks"
+      }
+    ],
+    "books": [
+      {
+        "title": "The Web Application Hacker's Handbook",
+        "author": "Stuttard, Pinto",
+        "year": "2011",
+        "description": "Web app security testing guide."
+      },
+      {
+        "title": "Practical Malware Analysis",
+        "author": "Michael Sikorski",
+        "year": "2012",
+        "description": "Malware analysis and reverse engineering."
+      },
+      {
+        "title": "Network Security Essentials",
+        "author": "William Stallings",
+        "year": "2016",
+        "description": "Fundamentals of network security."
+      },
+      {
+        "title": "Applied Cryptography",
+        "author": "Bruce Schneier",
+        "year": "2015",
+        "description": "Cryptography protocols and algorithms."
+      },
+      {
+        "title": "The Hacker Playbook",
+        "author": "Peter Kim",
+        "year": "2014",
+        "description": "Practical penetration testing techniques."
+      }
+    ]
+  },
+  "Data Science": {
+    "description": "Comprehensive data science path covering statistics, data analysis, visualization, and big data technologies.",
+    "icon": "📊",
+    "color": "#28a745",
+    "roadmap": [
+      {
+        "stage": 1,
+        "title": "Statistics Foundation",
+        "topics": [
+          "Descriptive Statistics",
+          "Probability",
+          "Hypothesis Testing",
+          "Bayesian Statistics"
+        ],
+        "duration": "4-5 weeks"
+      },
+      {
+        "stage": 2,
+        "title": "Data Analysis with Python",
+        "topics": [
+          "NumPy",
+          "Pandas",
+          "Data Cleaning",
+          "Data Wrangling"
+        ],
+        "duration": "4-5 weeks"
+      },
+      {
+        "stage": 3,
+        "title": "Data Visualization",
+        "topics": [
+          "Matplotlib",
+          "Seaborn",
+          "Plotly",
+          "Dashboard Creation"
+        ],
+        "duration": "3-4 weeks"
+      },
+      {
+        "stage": 4,
+        "title": "SQL & Databases",
+        "topics": [
+          "Advanced SQL",
+          "Data Warehousing",
+          "ETL",
+          "BigQuery"
+        ],
+        "duration": "4-5 weeks"
+      },
+      {
+        "stage": 5,
+        "title": "Big Data Technologies",
+        "topics": [
+          "Hadoop",
+          "Spark",
+          "Hive",
+          "Kafka"
+        ],
+        "duration": "6-7 weeks"
+      },
+      {
+        "stage": 6,
+        "title": "ML for Data Science",
+        "topics": [
+          "Feature Engineering",
+          "Model Selection",
+          "Evaluation Metrics",
+          "A/B Testing"
+        ],
+        "duration": "5-6 weeks"
+      }
+    ],
+    "books": [
+      {
+        "title": "Python for Data Analysis",
+        "author": "Wes McKinney",
+        "year": "2017",
+        "description": "Data analysis with pandas and Python."
+      },
+      {
+        "title": "The Data Science Handbook",
+        "author": "Jake VanderPlas",
+        "year": "2016",
+        "description": "Essential tools for working with data."
+      },
+      {
+        "title": "Storytelling with Data",
+        "author": "Cole Nussbaumer",
+        "year": "2015",
+        "description": "Data visualization and presentation."
+      },
+      {
+        "title": "Practical Statistics for Data Scientists",
+        "author": "Bruce, Bruce",
+        "year": "2017",
+        "description": "Statistical methods for data science."
+      },
+      {
+        "title": "Big Data: Principles and Best Practices",
+        "author": "Nathan Marz",
+        "year": "2015",
+        "description": "Scalable big data architectures."
+      }
+    ]
+  }
+}

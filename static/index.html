@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cursor AI UI</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --panel: #121a35;
+      --text: #e8ecf1;
+      --muted: #a8b2c7;
+      --accent: #6aa6ff;
+      --ring: rgba(106, 166, 255, 0.45);
+      --tooltip: #10172a;
+      --tooltip-border: #213055;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, Apple Color Emoji, Segoe UI Emoji;
+      background: radial-gradient(1200px 800px at 60% -20%, #152046 0%, var(--bg) 40%), var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: grid;
+      grid-template-rows: auto 1fr;
+    }
+    header {
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0));
+    }
+    header h1 {
+      font-size: 16px;
+      margin: 0;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+    }
+    header .status { color: var(--muted); font-size: 12px; }
+
+    main { display: grid; grid-template-columns: 1fr 380px; gap: 18px; padding: 18px; }
+    .canvas {
+      position: relative;
+      border-radius: 14px;
+      background: linear-gradient(180deg, #0f1831, #0c142a);
+      border: 1px solid rgba(255,255,255,0.06);
+      overflow: hidden;
+      min-height: 70vh;
+    }
+    .panel {
+      border-radius: 14px;
+      background: linear-gradient(180deg, #101a37, #0e1530);
+      border: 1px solid rgba(255,255,255,0.06);
+      padding: 14px;
+      display: grid;
+      grid-template-rows: auto auto 1fr;
+      gap: 12px;
+      height: fit-content;
+    }
+    .panel h2 { margin: 0; font-size: 14px; font-weight: 600; }
+    .panel .muted { color: var(--muted); font-size: 12px; }
+    .panel pre {
+      margin: 0;
+      white-space: pre-wrap;
+      word-break: break-word;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      background: #0a1126;
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 10px;
+      padding: 10px;
+      max-height: 260px;
+      overflow: auto;
+      font-size: 12px;
+      color: #dbe7ff;
+    }
+
+    /* Cursor ring + tooltip */
+    .cursor-ring {
+      position: absolute;
+      width: 22px;
+      height: 22px;
+      margin-left: -11px;
+      margin-top: -11px;
+      border-radius: 999px;
+      background: radial-gradient(closest-side, rgba(106,166,255,0.35), rgba(106,166,255,0.08));
+      outline: 1px solid var(--accent);
+      box-shadow: 0 0 22px var(--ring);
+      pointer-events: none;
+      transition: transform 90ms linear;
+      transform: translate3d(50%, 50%, 0);
+    }
+    .tooltip {
+      position: absolute;
+      padding: 8px 10px;
+      font-size: 12px;
+      border-radius: 8px;
+      background: var(--tooltip);
+      border: 1px solid var(--tooltip-border);
+      color: var(--text);
+      pointer-events: none;
+      transform: translate3d(12px, 12px, 0);
+      opacity: 0;
+      transition: opacity 120ms ease;
+      max-width: 260px;
+    }
+    .tooltip.show { opacity: 1; }
+
+    .hint {
+      position: absolute; bottom: 10px; right: 10px;
+      color: var(--muted); font-size: 12px;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.06);
+      padding: 6px 8px; border-radius: 8px;
+    }
+    .cta {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: linear-gradient(180deg, #3b7cff, #2a6ceb);
+      color: white; border: none; padding: 8px 12px; border-radius: 10px;
+      cursor: pointer; font-weight: 600; font-size: 12px;
+      box-shadow: 0 8px 28px rgba(58, 124, 255, 0.3);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Cursor AI Demo</h1>
+    <div class="status">Backend: <span id="health">checking…</span></div>
+  </header>
+
+  <main>
+    <div class="canvas" id="canvas">
+      <div class="cursor-ring" id="ring" style="left: 50%; top: 50%"></div>
+      <div class="tooltip" id="tooltip"></div>
+      <div class="hint">Move your mouse, click, or press keys</div>
+    </div>
+
+    <section class="panel">
+      <div>
+        <h2>AI Prompt</h2>
+        <div class="muted">What we would send to a model</div>
+      </div>
+      <pre id="prompt">(interact to generate)</pre>
+      <div>
+        <h2>Suggestion</h2>
+        <pre id="suggestion">(waiting…)</pre>
+      </div>
+      <button class="cta" id="centerBtn">Center Cursor Ring</button>
+    </section>
+  </main>
+
+  <script>
+    const healthEl = document.getElementById('health');
+    const canvas = document.getElementById('canvas');
+    const ring = document.getElementById('ring');
+    const tooltip = document.getElementById('tooltip');
+    const promptEl = document.getElementById('prompt');
+    const suggestionEl = document.getElementById('suggestion');
+    const centerBtn = document.getElementById('centerBtn');
+
+    // Health check
+    fetch('/health').then(r => r.ok ? r.json() : Promise.reject()).then(() => {
+      healthEl.textContent = 'ok';
+    }).catch(() => healthEl.textContent = 'unavailable');
+
+    // Helpers
+    function clamp(v, min, max) { return Math.max(min, Math.min(max, v)); }
+    function setRing(x, y) {
+      ring.style.left = x + 'px';
+      ring.style.top = y + 'px';
+    }
+    function showTooltip(text, x, y) {
+      if (!text) { tooltip.classList.remove('show'); return; }
+      tooltip.textContent = text;
+      tooltip.style.left = x + 'px';
+      tooltip.style.top = y + 'px';
+      tooltip.classList.add('show');
+      clearTimeout(showTooltip._t);
+      showTooltip._t = setTimeout(() => tooltip.classList.remove('show'), 1000);
+    }
+
+    // Initial ring position: center
+    const rect = () => canvas.getBoundingClientRect();
+    setRing(rect().width / 2, rect().height / 2);
+    centerBtn.addEventListener('click', () => setRing(rect().width / 2, rect().height / 2));
+
+    // Event sampling (limit backend traffic)
+    let lastSentAt = 0;
+    const MIN_INTERVAL_MS = 250;
+
+    function sendEvent(eventType, x, y, context) {
+      const now = performance.now();
+      if (eventType === 'move' && now - lastSentAt < MIN_INTERVAL_MS) return;
+      lastSentAt = now;
+
+      const payload = { eventType, x, y, timestamp: Date.now() / 1000, context };
+      fetch('/api/cursor', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      }).then(r => r.json()).then(data => {
+        promptEl.textContent = data.prompt || '(no prompt)';
+        suggestionEl.textContent = JSON.stringify(data, null, 2);
+
+        if (data.action === 'move_cursor' && data.targetPosition) {
+          const rct = rect();
+          const nx = clamp(data.targetPosition.x, 0, rct.width);
+          const ny = clamp(data.targetPosition.y, 0, rct.height);
+          setRing(nx, ny);
+        }
+        if (data.action === 'show_tooltip') {
+          const rct = rect();
+          const tx = clamp(x + 14, 0, rct.width - 10);
+          const ty = clamp(y + 14, 0, rct.height - 10);
+          showTooltip(data.tooltipText, tx, ty);
+        }
+      }).catch(err => {
+        suggestionEl.textContent = 'Error: ' + String(err);
+      });
+    }
+
+    // Track mouse in the canvas only
+    canvas.addEventListener('mousemove', (e) => {
+      const rct = rect();
+      const x = e.clientX - rct.left; const y = e.clientY - rct.top;
+      setRing(x, y);
+      sendEvent('move', x, y);
+    });
+    canvas.addEventListener('click', (e) => {
+      const rct = rect();
+      const x = e.clientX - rct.left; const y = e.clientY - rct.top;
+      sendEvent('click', x, y);
+    });
+    window.addEventListener('keydown', (e) => {
+      // Use last ring position relative to canvas
+      const rct = rect();
+      const x = parseFloat(ring.style.left) || rct.width / 2;
+      const y = parseFloat(ring.style.top) || rct.height / 2;
+      sendEvent('key', x, y, { key: e.key });
+    });
+  </script>
+</body>
+</html>
+
+
+

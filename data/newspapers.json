@@ -1,0 +1,892 @@
+[
+  {
+    "id": "REGIONAL_TAMIL_TECH_2026-12-11",
+    "sourceCode": "REGIONAL_TAMIL_TECH",
+    "publication": "Dinamalar & Regional Digest",
+    "title": "Tamil Nadu & Regional Education & Tech Digest",
+    "category": "Regional & Education",
+    "language": "English / Tamil Focus",
+    "color": "#b91c1c",
+    "date": "2026-12-11",
+    "edition": "AI Daily Academic Digest",
+    "aiGenerated": true,
+    "isLiveFeed": false,
+    "aiSummary": "AI Daily Briefing (2026-12-11): Today's Dinamalar & Regional Digest edition highlights 3 curated stories in Regional & Education, led by \"Tamil Nadu FinTech & AI Skill Hubs Expand Campus Training Programs\". Key focus areas include academic research, policy updates, and emerging industry skills for students and faculty.",
+    "articles": [
+      {
+        "headline": "Tamil Nadu FinTech & AI Skill Hubs Expand Campus Training Programs",
+        "summary": "State skill development centers partner with engineering colleges to offer industry-certified courses in Cloud, Generative AI, and EV Design.",
+        "takeaway": "Check Naan Mudhalvan & campus placement skill portals.",
+        "publishedAt": "2026-12-11T06:30:00Z",
+        "readingTime": "4 min read",
+        "url": null
+      },
+      {
+        "headline": "Chennai & Coimbatore Industrial Corridors Add New Robotics & Aero Testing Labs",
+        "summary": "Regional manufacturing clusters open doors for student industrial visits, internships, and sponsored capstone projects.",
+        "takeaway": "Great opportunity for regional internships and core engineering roles.",
+        "publishedAt": "2026-12-11T07:30:00Z",
+        "readingTime": "2 min read",
+        "url": null
+      },
+      {
+        "headline": "Public & University Digital Libraries Digitize Rare Tamil & Scientific Manuscripts",
+        "summary": "High-resolution OCR and multilingual AI indexing make historical literature and regional science archives searchable online.",
+        "takeaway": "Preserving heritage alongside modern digital libraries.",
+        "publishedAt": "2026-12-11T08:30:00Z",
+        "readingTime": "3 min read",
+        "url": null
+      }
+    ],
+    "pages": [],
+    "generatedAt": "2026-12-11T03:59:09.398Z"
+  },
+  {
+    "id": "SPORTS_YOUTH_2026-12-11",
+    "sourceCode": "SPORTS_YOUTH",
+    "publication": "Sports & Youth Chronicle",
+    "title": "Sports & Campus Youth Chronicle",
+    "category": "Sports & Culture",
+    "language": "English",
+    "color": "#d97706",
+    "date": "2026-12-11",
+    "edition": "AI Daily Academic Digest",
+    "aiGenerated": true,
+    "isLiveFeed": false,
+    "aiSummary": "AI Daily Briefing (2026-12-11): Today's Sports & Youth Chronicle edition highlights 2 curated stories in Sports & Culture, led by \"Inter-University Athletics & Cricket Championships Introduce Biometric Analytics\". Key focus areas include academic research, policy updates, and emerging industry skills for students and faculty.",
+    "articles": [
+      {
+        "headline": "Inter-University Athletics & Cricket Championships Introduce Biometric Analytics",
+        "summary": "Collegiate sports academies adopt wearable workload tracking and AI video biomechanics to boost endurance and prevent injuries.",
+        "takeaway": "Sports science meets wearable IoT.",
+        "publishedAt": "2026-12-11T06:30:00Z",
+        "readingTime": "4 min read",
+        "url": null
+      },
+      {
+        "headline": "National Chess & Coding Olympiads See Record Participation from Engineering Students",
+        "summary": "Young grandmasters and algorithmic programmers showcased rapid strategic thinking across national university circuits.",
+        "takeaway": "Stay active in campus coding & chess clubs!",
+        "publishedAt": "2026-12-11T07:30:00Z",
+        "readingTime": "2 min read",
+        "url": null
+      }
+    ],
+    "pages": [],
+    "generatedAt": "2026-12-11T03:59:09.397Z"
+  },
+  {
+    "id": "BBC_WORLD_2026-12-11",
+    "sourceCode": "BBC_WORLD",
+    "publication": "BBC World Chronicle",
+    "title": "BBC World — Global Affairs & Sustainability",
+    "category": "World News",
+    "language": "English",
+    "color": "#475569",
+    "date": "2026-12-11",
+    "edition": "AI Daily Academic Digest",
+    "aiGenerated": true,
+    "isLiveFeed": false,
+    "aiSummary": "AI Daily Briefing (2026-12-11): Today's BBC World Chronicle edition highlights 3 curated stories in World News, led by \"Global Climate Tech Accord Expands Open-Source Weather Forecasting Data\". Key focus areas include academic research, policy updates, and emerging industry skills for students and faculty.",
+    "articles": [
+      {
+        "headline": "Global Climate Tech Accord Expands Open-Source Weather Forecasting Data",
+        "summary": "International meteorological agencies agreed to share high-resolution atmospheric datasets for AI-driven extreme weather early warnings.",
+        "takeaway": "Global science diplomacy & open data initiative.",
+        "publishedAt": "2026-12-11T06:30:00Z",
+        "readingTime": "4 min read",
+        "url": null
+      },
+      {
+        "headline": "International Universities Launch Joint Digital Library & Micro-Credential Exchange",
+        "summary": "Cross-border academic alliances allow engineering students to earn verified credits in sustainability, AI ethics, and data science.",
+        "takeaway": "Check international exchange & online credit programs.",
+        "publishedAt": "2026-12-11T07:30:00Z",
+        "readingTime": "2 min read",
+        "url": null
+      },
+      {
+        "headline": "Ocean Desalination Plants Adopt Energy-Recovery Membranes to Cut Costs",
+        "summary": "Coastal cities deploy graphene-assisted reverse osmosis modules reducing electricity demand per cubic meter of fresh water.",
+        "takeaway": "Relevant to Chemical, Civil & Environmental Engineering.",
+        "publishedAt": "2026-12-11T08:30:00Z",
+        "readingTime": "3 min read",
+        "url": null
+      }
+    ],
+    "pages": [],
+    "generatedAt": "2026-12-11T03:59:09.395Z"
+  },
+  {
+    "id": "IEEE_SPECTRUM_2026-12-11",
+    "sourceCode": "IEEE_SPECTRUM",
+    "publication": "IEEE Spectrum",
+    "title": "IEEE Spectrum — Engineering & Robotics Daily",
+    "category": "Engineering & Robotics",
+    "language": "English",
+    "color": "#0284c7",
+    "date": "2026-12-11",
+    "edition": "AI Daily Academic Digest",
+    "aiGenerated": true,
+    "isLiveFeed": false,
+    "aiSummary": "AI Daily Briefing (2026-12-11): Today's IEEE Spectrum edition highlights 3 curated stories in Engineering & Robotics, led by \"Silicon Carbide Power Inverters Boost Electric Vehicle Range & Fast Charging\". Key focus areas include academic research, policy updates, and emerging industry skills for students and faculty.",
+    "articles": [
+      {
+        "headline": "Silicon Carbide Power Inverters Boost Electric Vehicle Range & Fast Charging",
+        "summary": "Wide-bandgap power electronics reduce switching losses by over 40% in next-generation EV drivetrains and industrial motor drives.",
+        "takeaway": "Core topic for EEE, Mechanical & Automotive Engineering.",
+        "publishedAt": "2026-12-11T06:30:00Z",
+        "readingTime": "4 min read",
+        "url": null
+      },
+      {
+        "headline": "Tactile Dexterous Robot Hands Master Delicate Warehouse & Lab Assembly",
+        "summary": "High-density optical tactile skins combined with reinforcement learning allow robotic grippers to handle fragile glassware safely.",
+        "takeaway": "Directly connects Robotics, Mechatronics & Control Systems.",
+        "publishedAt": "2026-12-11T07:30:00Z",
+        "readingTime": "2 min read",
+        "url": null
+      },
+      {
+        "headline": "Digital Twins Optimize Structural Health Monitoring of Bridges & Dams",
+        "summary": "Real-time finite-element models paired with fiber-optic strain gauges detect micro-cracks long before visual inspection.",
+        "takeaway": "Modern Civil & Structural Engineering showcase.",
+        "publishedAt": "2026-12-11T08:30:00Z",
+        "readingTime": "3 min read",
+        "url": null
+      }
+    ],
+    "pages": [],
+    "generatedAt": "2026-12-11T03:59:09.393Z"
+  },
+  {
+    "id": "SCIENCE_DAILY_2026-12-11",
+    "sourceCode": "SCIENCE_DAILY",
+    "publication": "Nature & Science Digest",
+    "title": "Nature & Science Daily — Research Bulletin",
+    "category": "Science & Space",
+    "language": "English",
+    "color": "#059669",
+    "date": "2026-12-11",
+    "edition": "AI Daily Academic Digest",
+    "aiGenerated": true,
+    "isLiveFeed": false,
+    "aiSummary": "AI Daily Briefing (2026-12-11): Today's Nature & Science Digest edition highlights 3 curated stories in Science & Space, led by \"Next-Generation Solar Perovskite Tandem Cells Cross 33% Lab Efficiency\". Key focus areas include academic research, policy updates, and emerging industry skills for students and faculty.",
+    "articles": [
+      {
+        "headline": "Next-Generation Solar Perovskite Tandem Cells Cross 33% Lab Efficiency",
+        "summary": "Materials researchers demonstrated improved thermal stability for tandem solar cells, bringing commercial rooftop deployment closer.",
+        "takeaway": "Important milestone for Physics, Chemistry & Renewable Energy research.",
+        "publishedAt": "2026-12-11T06:30:00Z",
+        "readingTime": "4 min read",
+        "url": null
+      },
+      {
+        "headline": "CRISPR-Based Diagnostic Strips Enable Rapid Point-of-Care Screening",
+        "summary": "Biotechnology teams validated paper-strip biosensors capable of detecting pathogens in under 20 minutes without lab PCR thermocyclers.",
+        "takeaway": "Key advancement for Bio-Technology and Bio-Medical students.",
+        "publishedAt": "2026-12-11T07:30:00Z",
+        "readingTime": "2 min read",
+        "url": null
+      },
+      {
+        "headline": "Deep-Space Optical Communication Link Delivers High-Bandwidth Telemetry",
+        "summary": "Laser-based interplanetary downlink tests achieved multi-megabit data transfer rates over millions of kilometers.",
+        "takeaway": "Breakthrough in Photonics, Signal Processing & Aerospace.",
+        "publishedAt": "2026-12-11T08:30:00Z",
+        "readingTime": "3 min read",
+        "url": null
+      }
+    ],
+    "pages": [],
+    "generatedAt": "2026-12-11T03:59:09.390Z"
+  },
+  {
+    "id": "ECONOMIC_TIMES_2026-12-11",
+    "sourceCode": "ECONOMIC_TIMES",
+    "publication": "The Economic Times",
+    "title": "The Economic Times — Startups, Markets & FinTech",
+    "category": "Business & Startups",
+    "language": "English",
+    "color": "#ea580c",
+    "date": "2026-12-11",
+    "edition": "AI Daily Academic Digest",
+    "aiGenerated": true,
+    "isLiveFeed": false,
+    "aiSummary": "AI Daily Briefing (2026-12-11): Today's The Economic Times edition highlights 3 curated stories in Business & Startups, led by \"DeepTech & University-Incubated Startups Raise Record Seed Funding\". Key focus areas include academic research, policy updates, and emerging industry skills for students and faculty.",
+    "articles": [
+      {
+        "headline": "DeepTech & University-Incubated Startups Raise Record Seed Funding",
+        "summary": "Venture funds increased allocations for campus-born startups building robotics, clean-tech materials, and enterprise SaaS automation.",
+        "takeaway": "Check institutional startup incubation grants and patent filing desks.",
+        "publishedAt": "2026-12-11T06:30:00Z",
+        "readingTime": "4 min read",
+        "url": null
+      },
+      {
+        "headline": "UPI & Real-Time Payment Rails Cross New Monthly Transaction Milestone",
+        "summary": "FinTech infrastructure continues scaling instant micropayments, automated campus fee settlements, and programmable merchant receipts.",
+        "takeaway": "System scale architecture study for IT & FinTech enthusiasts.",
+        "publishedAt": "2026-12-11T07:30:00Z",
+        "readingTime": "2 min read",
+        "url": null
+      },
+      {
+        "headline": "Global Capability Centers Expand Engineering Leadership Hiring in Tier-2 Cities",
+        "summary": "Multinational R&D hubs are setting up satellite engineering centers near major technical university clusters.",
+        "takeaway": "Promising placement trend for graduating cohorts.",
+        "publishedAt": "2026-12-11T08:30:00Z",
+        "readingTime": "3 min read",
+        "url": null
+      }
+    ],
+    "pages": [],
+    "generatedAt": "2026-12-11T03:59:09.387Z"
+  },
+  {
+    "id": "MIT_TECH_AI_2026-12-11",
+    "sourceCode": "MIT_TECH_AI",
+    "publication": "MIT Technology Review / AI Daily",
+    "title": "MIT Tech & AI Daily — Computing Chronicle",
+    "category": "Artificial Intelligence",
+    "language": "English",
+    "color": "#7c3aed",
+    "date": "2026-12-11",
+    "edition": "AI Daily Academic Digest",
+    "aiGenerated": true,
+    "isLiveFeed": false,
+    "aiSummary": "AI Daily Briefing (2026-12-11): Today's MIT Technology Review / AI Daily edition highlights 3 curated stories in Artificial Intelligence, led by \"Small Specialized Language Models Achieve High Accuracy on Campus Edge Hardware\". Key focus areas include academic research, policy updates, and emerging industry skills for students and faculty.",
+    "articles": [
+      {
+        "headline": "Small Specialized Language Models Achieve High Accuracy on Campus Edge Hardware",
+        "summary": "Quantized open-weight models running locally on modest GPUs are transforming offline tutoring, code review, and scientific literature synthesis.",
+        "takeaway": "Explore Model Quantization & RAG architectures in the AI/ML roadmap.",
+        "publishedAt": "2026-12-11T06:30:00Z",
+        "readingTime": "4 min read",
+        "url": null
+      },
+      {
+        "headline": "Post-Quantum Cryptography Migration Begins for Enterprise & Academic Networks",
+        "summary": "Standards bodies finalized lattice-based encryption rollout guidelines to protect long-lived research and institutional archives.",
+        "takeaway": "Essential reading for Cyber Security & Cryptography students.",
+        "publishedAt": "2026-12-11T07:30:00Z",
+        "readingTime": "2 min read",
+        "url": null
+      },
+      {
+        "headline": "Autonomous Lab Robotics Accelerates Battery Electrolyte Discovery",
+        "summary": "AI-guided robotic synthesis platforms screened thousands of non-flammable electrolyte formulations in weeks rather than years.",
+        "takeaway": "Cross-disciplinary breakthrough spanning AI, Chemistry & Robotics.",
+        "publishedAt": "2026-12-11T08:30:00Z",
+        "readingTime": "3 min read",
+        "url": null
+      }
+    ],
+    "pages": [],
+    "generatedAt": "2026-12-11T03:59:09.384Z"
+  },
+  {
+    "id": "INDIAN_EXPRESS_2026-12-11",
+    "sourceCode": "INDIAN_EXPRESS",
+    "publication": "The Indian Express",
+    "title": "The Indian Express — Governance & Economy",
+    "category": "Economy & Governance",
+    "language": "English",
+    "color": "#0f766e",
+    "date": "2026-12-11",
+    "edition": "AI Daily Academic Digest",
+    "aiGenerated": true,
+    "isLiveFeed": false,
+    "aiSummary": "AI Daily Briefing (2026-12-11): Today's The Indian Express edition highlights 3 curated stories in Economy & Governance, led by \"Digital Public Infrastructure Standards Adopted for Cross-Border Credential Verification\". Key focus areas include academic research, policy updates, and emerging industry skills for students and faculty.",
+    "articles": [
+      {
+        "headline": "Digital Public Infrastructure Standards Adopted for Cross-Border Credential Verification",
+        "summary": "Academic transcripts and professional certifications can now be cryptographically verified in seconds through standardized digital wallets.",
+        "takeaway": "Relevant for Cybersecurity, Distributed Systems & E-Governance studies.",
+        "publishedAt": "2026-12-11T06:30:00Z",
+        "readingTime": "4 min read",
+        "url": null
+      },
+      {
+        "headline": "Manufacturing & Semiconductor Packaging Parks Attract New R&D Centers",
+        "summary": "New electronics assembly and chip-testing clusters are partnering with engineering colleges for specialized VLSI internships.",
+        "takeaway": "High-growth career track for ECE, EEE & Instrumentation students.",
+        "publishedAt": "2026-12-11T07:30:00Z",
+        "readingTime": "2 min read",
+        "url": null
+      },
+      {
+        "headline": "Urban Water & Smart Drainage Analytics Pilot Reduces Monsoon Disruption",
+        "summary": "Sensor-driven civil infrastructure dashboards helped municipalities predict localized flooding 6 hours ahead of peak rainfall.",
+        "takeaway": "Case study for Civil Engineering & IoT Data Analytics.",
+        "publishedAt": "2026-12-11T08:30:00Z",
+        "readingTime": "3 min read",
+        "url": null
+      }
+    ],
+    "pages": [],
+    "generatedAt": "2026-12-11T03:59:09.381Z"
+  },
+  {
+    "id": "TIMES_OF_INDIA_2026-12-11",
+    "sourceCode": "TIMES_OF_INDIA",
+    "publication": "The Times of India",
+    "title": "The Times of India — Campus & India Daily",
+    "category": "National & Campus",
+    "language": "English",
+    "color": "#dc2626",
+    "date": "2026-12-11",
+    "edition": "AI Daily Academic Digest",
+    "aiGenerated": true,
+    "isLiveFeed": false,
+    "aiSummary": "AI Daily Briefing (2026-12-11): Today's The Times of India edition highlights 3 curated stories in National & Campus, led by \"Campus Placement Season Sees Surge in AI Engineering, Cloud & Embedded Roles\". Key focus areas include academic research, policy updates, and emerging industry skills for students and faculty.",
+    "articles": [
+      {
+        "headline": "Campus Placement Season Sees Surge in AI Engineering, Cloud & Embedded Roles",
+        "summary": "Recruiters visiting engineering campuses report a 28% rise in demand for full-stack AI systems, cybersecurity analysts, and EV embedded software engineers.",
+        "takeaway": "Focus on system design, Python/Node backends, and domain roadmaps.",
+        "publishedAt": "2026-12-11T06:30:00Z",
+        "readingTime": "4 min read",
+        "url": null
+      },
+      {
+        "headline": "National Hackathon Highlights Student Innovations in Healthcare & Smart Agriculture",
+        "summary": "Student teams showcased low-cost biomedical sensors, precision irrigation IoT nodes, and regional-language voice assistants.",
+        "takeaway": "Great inspiration for final-year capstone and ECE/Biotech/CSE projects.",
+        "publishedAt": "2026-12-11T07:30:00Z",
+        "readingTime": "2 min read",
+        "url": null
+      },
+      {
+        "headline": "Metro Rail & Digital Transit Passes Link Directly with University Student IDs",
+        "summary": "Updated smart-mobility initiatives enable seamless concessional transit passes for verified college students across major metro corridors.",
+        "takeaway": "Campus & civic student utility update.",
+        "publishedAt": "2026-12-11T08:30:00Z",
+        "readingTime": "3 min read",
+        "url": null
+      }
+    ],
+    "pages": [],
+    "generatedAt": "2026-12-11T03:59:09.375Z"
+  },
+  {
+    "id": "THE_HINDU_2026-12-11",
+    "sourceCode": "THE_HINDU",
+    "publication": "The Hindu",
+    "title": "The Hindu — National & Academic Edition",
+    "category": "National & Policy",
+    "language": "English",
+    "color": "#1d4ed8",
+    "date": "2026-12-11",
+    "edition": "AI Daily Academic Digest",
+    "aiGenerated": true,
+    "isLiveFeed": false,
+    "aiSummary": "AI Daily Briefing (2026-12-11): Today's The Hindu edition highlights 3 curated stories in National & Policy, led by \"Higher Education Digital Stack & AI Research Fellowships Expanded Across Universities\". Key focus areas include academic research, policy updates, and emerging industry skills for students and faculty.",
+    "articles": [
+      {
+        "headline": "Higher Education Digital Stack & AI Research Fellowships Expanded Across Universities",
+        "summary": "National education boards announced expanded fellowships for undergraduate and postgraduate AI, semiconductor, and climate research labs across technical campuses.",
+        "takeaway": "Useful for GATE, UPSC GS-III & campus research grant applicants.",
+        "publishedAt": "2026-12-11T06:30:00Z",
+        "readingTime": "4 min read",
+        "url": null
+      },
+      {
+        "headline": "Central Library Consortium Integrates Open-Access Journals for Engineering Campuses",
+        "summary": "Over 400 academic institutions gain unified access to peer-reviewed journals, archival newspapers, and open digital textbooks under the national knowledge grid.",
+        "takeaway": "Students and faculty can cite open-access IEEE and Springer preprints directly.",
+        "publishedAt": "2026-12-11T07:30:00Z",
+        "readingTime": "2 min read",
+        "url": null
+      },
+      {
+        "headline": "Green Grid & Renewable Energy Storage Targets Accelerated for 2027",
+        "summary": "Grid operators outlined battery storage corridors and smart microgrid deployments to stabilize peak industrial and campus energy loads.",
+        "takeaway": "Key policy update for Electrical, Mechanical & Civil engineering coursework.",
+        "publishedAt": "2026-12-11T08:30:00Z",
+        "readingTime": "3 min read",
+        "url": null
+      }
+    ],
+    "pages": [],
+    "generatedAt": "2026-12-11T03:59:09.370Z"
+  },
+  {
+    "id": "REGIONAL_TAMIL_TECH_2026-12-10",
+    "sourceCode": "REGIONAL_TAMIL_TECH",
+    "publication": "Dinamalar & Regional Digest",
+    "title": "Tamil Nadu & Regional Education & Tech Digest",
+    "category": "Regional & Education",
+    "language": "English / Tamil Focus",
+    "color": "#b91c1c",
+    "date": "2026-12-10",
+    "edition": "AI Live RSS Edition",
+    "aiGenerated": true,
+    "isLiveFeed": true,
+    "aiSummary": "AI Daily Briefing (2026-12-10): Today's Dinamalar & Regional Digest edition highlights 4 curated stories in Regional & Education, led by \"ETEducation to host EDNXT Chennai on 10 December 2026, spotlighting how education and tech can power a risin.. - ET Education\". Key focus areas include academic research, policy updates, and emerging industry skills for students and faculty.",
+    "articles": [
+      {
+        "headline": "ETEducation to host EDNXT Chennai on 10 December 2026, spotlighting how education and tech can power a risin.. - ET Education",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwJBVV95cUxQX1pVWEpnRVU1SmNpSjEyYVhKRXdKT243NTBsSWxjYVdleC1ncktXQXVWU0VveS0zWjNaMm1WRFNCbDQ3RVZocThWeHFQM1ZvUUhqV2FFQWFTOGxEX2pxSUFjdEFNVFpYWEZWcW9KQzh4WjBKZFEzLTBnWnRCRHhSMUFvRXhENmZCMHdfalVRTG9HMGk1N2NLS0pHX3",
+        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQX1pVWEpnRVU1SmNpSjEyYVhKRXdKT243NTBsSWxjYVdleC1ncktXQXVWU0VveS0zWjNaMm1WRFNCbDQ3RVZocThWeHFQM1ZvUUhqV2FFQWFTOGxEX2pxSUFjdEFNVFpYWEZWcW9KQzh4WjBKZFEzLTBnWnRCRHhSMUFvRXhENmZCMHdfalVRTG9HMGk1N2NLS0pHX3ZVS2lWYXNNbk03Zk10NGwtOXFOR1pnSlhKRGpZeHdwcXl2TThjQU5BSUlNWWg5Mzh0cHFXZWZfc1ZwZGJQcE11ZFpxU3FvMW50QnNndlVkc3JVQ2RxNTlUa3hwNElxUTQxQzFlTWdBZHdEONIBjAJBVV95cUxPWUVjU0huYWpyMFZnVUJlcjRnMnRiNUpYRW1sbU5FSXhIenFJU3VOTmFQTnpBSDRKNnMzM1R3Zl9XVFRYNGY3eDhUQ2xHRDhldklwVUhKN1A0UUtUTlRZUnNzSVEyQ0p5cXRSeXFhWkp1b01iTzlmWkV0eDVEc2RqekJNVG1GZDZpT2JvRU1MTVZLRE5TV0FBUEJtYXMxLUQ2VVlUeFBCXzk4eG1fQVRvQnlfdlk4bndmT3dlSFdjX2lyLVRRQV9ONGxmcEo0ajdxRUY4OFRxcnZBWjJhZnM3aWJiSDVrd2FWdkNzVmVOaEJLNU11RFpJUmdqNVNvWEQ5R3I2QkVnTHBLY0xR?oc=5",
+        "publishedAt": "Tue, 08 Dec 2026 14:41:04 GMT",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "Campus innovators hog limelight at Anna University tech summit - The New Indian Express",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSXJIUlJWRnFub08ta3lrckZUa1BVTFJZY2lLSjdrMlVBdEwwSGhBbkNBMUVHV1hYWWQyWnBneU9CejREcHpDNDRfVnVZcUlJTHVkNHdZaFd4Zk5DSHNuM25xV3BPWWRTRXdxb0NFdmg3MkFEeWM1V1k0eU5xQlVzcXpkVktMVFFuZldMZ2Exa3ozU1liQ1FsN0tMVH",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSXJIUlJWRnFub08ta3lrckZUa1BVTFJZY2lLSjdrMlVBdEwwSGhBbkNBMUVHV1hYWWQyWnBneU9CejREcHpDNDRfVnVZcUlJTHVkNHdZaFd4Zk5DSHNuM25xV3BPWWRTRXdxb0NFdmg3MkFEeWM1V1k0eU5xQlVzcXpkVktMVFFuZldMZ2Exa3ozU1liQ1FsN0tMVHF3T2h1QmdXVTh5TXkyMDN2S3Nvd3VHU1ZORC1yVEk0cmtlY2M0RjDSAdABQVVfeXFMT2pDc2lvamFQTXNXQ0F0QmEzeHVoN0xhYjc2a3ljZlkwaDQ3SnpxZmZXZ3RjRmRvVDdRWUlkaFZIVU1uYlRXLVQ4QUU3LWRfRndoZmF2THlpdjFxWTlfYU54c05XTFhWa2hGam9wSGdPZUp6bWFVWndYaU1VOWhnNkI3dTdxMzBPRWhrTmFDX3c3ZlV1WXY4d3picWZsc193bnVrYXdkWmZQYmlMUE9xMWJEWDZPSXQyNHZSOVhid1NDbUhBQjBxckZCNVpBOE1LMw?oc=5",
+        "publishedAt": "Fri, 20 Nov 2026 08:00:00 GMT",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "What Should Schools Change First? Great India School Summit Hyderabad Has Its Answer Ready - ET Education",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxNb24xbXFCaWVsM1VyRjFleUxHbllTTllDdzcwdXpneGVUdDJKdmVOTS1XVVZuR3ItRnhnVHU2TGtOU1BvckxJemRncWV0Qlg0YlkxaU1nSGN6UkpneFB5b3BaRy1CSXY1NHd1alhKSGhDckxNV1lSckxEcDJZN3BUenF0MEhPN3pDTU1ocENrdy1hVzFZZ0NIQThrXz",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNb24xbXFCaWVsM1VyRjFleUxHbllTTllDdzcwdXpneGVUdDJKdmVOTS1XVVZuR3ItRnhnVHU2TGtOU1BvckxJemRncWV0Qlg0YlkxaU1nSGN6UkpneFB5b3BaRy1CSXY1NHd1alhKSGhDckxNV1lSckxEcDJZN3BUenF0MEhPN3pDTU1ocENrdy1hVzFZZ0NIQThrXzRiYUg1RnVYY0dieFY5UXpCU3NGNW9ERGJhVW4zMU5GS2sxMTdYQzNnZjkzSlNkRkhkZnAxd09rYng4UnRuTUIzbFozaGtYdVF1UdIB6wFBVV95cUxPTGpDTWxnOW1zZTIwXzBZWVFqend0VHJIMDZ1d256clMzUGJtMkNLQThhRlJlZHhDRjlKRWJNWUM1TnVrZ2tPZHFCd0tmbkZjQzVuQXNnNHZJTElRaFRaZm1Pdkl6aEZ3LWdxb1F3d1pQSjVGMW9xM09XWERuSVJGTVpZVXhQTUpxVVVKa1RSc1cxOHVCaHQ2UlBZeTJFTTVNc2dlbFpQUnczSXhPY3VzcXp2WUVHa1U1V05TTExuZzl5RnBoM0ZhZjFmTDd3Tkp1N3NvX2NTS0ctNU9KRllWOHZZWnhNNy1rdlR3?oc=5",
+        "publishedAt": "Tue, 08 Dec 2026 11:10:17 GMT",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "UWA Chennai campus receives final approval - The University of Western Australia",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNN1JBN2Y0MngteGFoTUF6ZUtESkw1NlphLUJ2OUozZXlsVXFrNWJBd2hKOGc3OHpYZ2pZNWQwWmlpYnNDVmVaYUF6MTZfRjFJV0xVOXlVSkducmhqUElJajc4c0pFY0x0Rm82LTkySnBWRHBfVkVYTDVfZDUzV1lWbmJsT2NwUWx4alRpZzhmdnF0X2hlNWc?oc=5\" ",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN1JBN2Y0MngteGFoTUF6ZUtESkw1NlphLUJ2OUozZXlsVXFrNWJBd2hKOGc3OHpYZ2pZNWQwWmlpYnNDVmVaYUF6MTZfRjFJV0xVOXlVSkducmhqUElJajc4c0pFY0x0Rm82LTkySnBWRHBfVkVYTDVfZDUzV1lWbmJsT2NwUWx4alRpZzhmdnF0X2hlNWc?oc=5",
+        "publishedAt": "Mon, 05 Oct 2026 07:00:00 GMT",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      }
+    ],
+    "pages": [],
+    "generatedAt": "2026-12-10T08:44:42.677Z"
+  },
+  {
+    "id": "SPORTS_YOUTH_2026-12-10",
+    "sourceCode": "SPORTS_YOUTH",
+    "publication": "Sports & Youth Chronicle",
+    "title": "Sports & Campus Youth Chronicle",
+    "category": "Sports & Culture",
+    "language": "English",
+    "color": "#d97706",
+    "date": "2026-12-10",
+    "edition": "AI Live RSS Edition",
+    "aiGenerated": true,
+    "isLiveFeed": true,
+    "aiSummary": "AI Daily Briefing (2026-12-10): Today's Sports & Youth Chronicle edition highlights 4 curated stories in Sports & Culture, led by \"Thirupparankundram dargah hearing LIVE: Supreme Court allows Uroos, but bars flag hoisting outside dargah premises - The Hindu\". Key focus areas include academic research, policy updates, and emerging industry skills for students and faculty.",
+    "articles": [
+      {
+        "headline": "Thirupparankundram dargah hearing LIVE: Supreme Court allows Uroos, but bars flag hoisting outside dargah premises - The Hindu",
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMmZJQ0hIVG9MZWhPTHoySXQ2NXVGc0RwLXpLSGlVWU1lY0VMY245U0lkZVZvMEVDb0hVeFQ2aUFaOHZvekxBN0pLTjN6NzhnRURhX3ZuS2NZRUI1by1rMm9TU1FMZjUwZVlqc2xHcW5UdzQyWHp0RUtDUVBxQ3UybHpiZlFxQldtUFA2VEd6MFR6d2NhbF",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMmZJQ0hIVG9MZWhPTHoySXQ2NXVGc0RwLXpLSGlVWU1lY0VMY245U0lkZVZvMEVDb0hVeFQ2aUFaOHZvekxBN0pLTjN6NzhnRURhX3ZuS2NZRUI1by1rMm9TU1FMZjUwZVlqc2xHcW5UdzQyWHp0RUtDUVBxQ3UybHpiZlFxQldtUFA2VEd6MFR6d2NhbF84TVV4ZUttQ1FTMlF1UUdRa0tHVWl0ZGRObFRRTlM5R2w3bExZR25QbnREX254dzNjclhlcDNqY1k5ZVdxdUxiZG93WXZlWmRSd2hzLU1xNmdm0gHvAUFVX3lxTE5aM3lDRE9ZekdCU2NwcmpUSkVoQ2xGQ2d5X0hxbFo0TTNFU0xKU0lUOHc4cnpPVWxZVGVwUEJOTGhLaVhMY3QzSk5oMldmdElScElTSk1VU1c1VlhSb3V3WTU4cDRkMk5QN1ZuOW03N21YOFF1Z1NqcEctTFhuSS1udDByMURkdGVIU2d3WHFVTWFEUTlQTExkNHFsbFRWY2JSNW1RQ1NnOW1RMHBZRENLV3o1UHlWc1lGOGJnQ2JTTnFYRHQ2ZmZxV1pETTNvYW1ES3VWYmZfTGdRT3d0UEJMdmNBZWthOHBmeDBXV2Z3?oc=5",
+        "publishedAt": "Thu, 10 Dec 2026 07:46:53 GMT",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India - CNBC",
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1rQmRuMXpaNGF2RS1aMDJLRVk2b1VMU3FVNTItVkJBa2hUdFU2STJBd2J0NVlPT3dpOUMwMlNLZ2dJRkpvaTU3N05mTzE5RW9nSXk0YUZOZUcxTFZsMlowNnc2NmdQNmNlUFNmSzU3SdIBdEFVX3lxTFBIa3haUHFSVFlpT2hmVDB1TnoxRThiTDdYNWFIT1",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rQmRuMXpaNGF2RS1aMDJLRVk2b1VMU3FVNTItVkJBa2hUdFU2STJBd2J0NVlPT3dpOUMwMlNLZ2dJRkpvaTU3N05mTzE5RW9nSXk0YUZOZUcxTFZsMlowNnc2NmdQNmNlUFNmSzU3SdIBdEFVX3lxTFBIa3haUHFSVFlpT2hmVDB1TnoxRThiTDdYNWFIT1ZXU0RrczRRM01TMjljNUN3aVk3ZHU3UXJ2bm50RVhJcnFaVjJTVHNhUzU1WE54Vi1Ud0ZWMl9zb2hKeHQ2RVJNeVZKYXZsVlJkUGpJZWF6?oc=5",
+        "publishedAt": "Thu, 10 Dec 2026 00:10:00 GMT",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "Former Punjab minister Laljit Bhullar dies by suicide in jail, say police | India News - Hindustan Times",
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPWFpYOEFrZnF4U2dxM3V3a2Q0SzJTa3VUWnhNRklsQTEyTlp6MkJ0TVV2ZkVyMlFHQkxJUHVhcHF5SzEwT0hMQVpaZGtValRQMXdNMEUwYlpfWHp1ekhPOWNkaWxVNzJRNW5TUGUyM0hncU1BdF91NFY5MXVmLWdxRGtjckZzeWJ2cEg3NEZvYUw1M1pEQ3",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWFpYOEFrZnF4U2dxM3V3a2Q0SzJTa3VUWnhNRklsQTEyTlp6MkJ0TVV2ZkVyMlFHQkxJUHVhcHF5SzEwT0hMQVpaZGtValRQMXdNMEUwYlpfWHp1ekhPOWNkaWxVNzJRNW5TUGUyM0hncU1BdF91NFY5MXVmLWdxRGtjckZzeWJ2cEg3NEZvYUw1M1pEQ3BMOUpTNDVRUTJHTlYtdTVBTnIweVdoNjJnX2w1bHZpN3M?oc=5",
+        "publishedAt": "Thu, 10 Dec 2026 04:22:45 GMT",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "Vandalur tiger trail: Key updates as massive search is on to capture GFD-22 near Chennai - The Hindu",
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT1JZeDI1b1JTY3Vub3JDN1NDUnJkMmpZRVpZeThOazhlN0ttVXlmb3ZPejBhZXJwOExZWFloNG5LcFJNVEQxZ3RrS2xkeGJtZmVFbnRvVlQ1b05mQVdmd1BNN2F2OUJqVFI3NXFWa0Y2MDI4VmQzUjBueEV0bWFuRDZaUE5aTFFtc0U2VGJnZFJ4RUc0Mm",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT1JZeDI1b1JTY3Vub3JDN1NDUnJkMmpZRVpZeThOazhlN0ttVXlmb3ZPejBhZXJwOExZWFloNG5LcFJNVEQxZ3RrS2xkeGJtZmVFbnRvVlQ1b05mQVdmd1BNN2F2OUJqVFI3NXFWa0Y2MDI4VmQzUjBueEV0bWFuRDZaUE5aTFFtc0U2VGJnZFJ4RUc0MmprTHVPaHVYa2lubDZQWVVpeTJ1QXdyN3d3T0gwajV3QWllY1hDX3hsb2pYRkRDOUNEQUtwWjVRNXdPa3o3RtIB2wFBVV95cUxOZm1nZExMaVNTaUM3bTRGYVc2MnNjcDFhc0N1RFZ2VElsQ0VKTGExQzlubnNUczg0Rmx5UVVITU1qWHNaYU9mU2M3YVFDYVg2N0pGN1R1N25kTFJOWExNX19YeFdJVk5tLUtwSlY4RjZBVnNXbHN5Yy1hVExFWVdLUVhUMzg2d1ZWQnlNNTN1UFhRbWVnQi1lRFNPY203QjlPMTdJLUtPVDBSUUhEMlFDNnBfb1hRZW02MDFmbm5JY002cWNIMEwxVDNHSHp2THBnR3c3QmdXS19UV2M?oc=5",
+        "publishedAt": "Thu, 10 Dec 2026 01:30:46 GMT",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      }
+    ],
+    "pages": [],
+    "generatedAt": "2026-12-10T08:44:41.438Z"
+  },
+  {
+    "id": "BBC_WORLD_2026-12-10",
+    "sourceCode": "BBC_WORLD",
+    "publication": "BBC World Chronicle",
+    "title": "BBC World — Global Affairs & Sustainability",
+    "category": "World News",
+    "language": "English",
+    "color": "#475569",
+    "date": "2026-12-10",
+    "edition": "AI Live RSS Edition",
+    "aiGenerated": true,
+    "isLiveFeed": true,
+    "aiSummary": "AI Daily Briefing (2026-12-10): Today's BBC World Chronicle edition highlights 4 curated stories in World News, led by \"Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM\". Key focus areas include academic research, policy updates, and emerging industry skills for students and faculty.",
+    "articles": [
+      {
+        "headline": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+        "summary": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
+        "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "Thu, 10 Dec 2026 05:49:20 GMT",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "Why this super El Niño is raising new questions about our changing climate",
+        "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
+        "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "Thu, 10 Dec 2026 00:27:23 GMT",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+        "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
+        "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "Thu, 10 Dec 2026 03:59:52 GMT",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+        "summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
+        "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "Thu, 10 Dec 2026 07:27:46 GMT",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      }
+    ],
+    "pages": [],
+    "generatedAt": "2026-12-10T08:44:40.918Z"
+  },
+  {
+    "id": "IEEE_SPECTRUM_2026-12-10",
+    "sourceCode": "IEEE_SPECTRUM",
+    "publication": "IEEE Spectrum",
+    "title": "IEEE Spectrum — Engineering & Robotics Daily",
+    "category": "Engineering & Robotics",
+    "language": "English",
+    "color": "#0284c7",
+    "date": "2026-12-10",
+    "edition": "AI Live RSS Edition",
+    "aiGenerated": true,
+    "isLiveFeed": true,
+    "aiSummary": "AI Daily Briefing (2026-12-10): Today's IEEE Spectrum edition highlights 4 curated stories in Engineering & Robotics, led by \"Wi-Fi That Can Withstand a Nuclear Reactor - IEEE Spectrum\". Key focus areas include academic research, policy updates, and emerging industry skills for students and faculty.",
+    "articles": [
+      {
+        "headline": "Wi-Fi That Can Withstand a Nuclear Reactor - IEEE Spectrum",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1UlQzLVI3SWxJY0lJMXY4ck9Cd1VmTldQamZrNVMxUmV4cXBnUlE2QmlRVHpyRWd4aFJfdnA2bkwwVVh4ZHNjWi0zWHhGNW44bGgwbnRJYTd3Y1BUb3c5bTVycVg?oc=5\" target=\"_blank\">Wi-Fi That Can Withstand a Nuclear Reactor</a> <font",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1UlQzLVI3SWxJY0lJMXY4ck9Cd1VmTldQamZrNVMxUmV4cXBnUlE2QmlRVHpyRWd4aFJfdnA2bkwwVVh4ZHNjWi0zWHhGNW44bGgwbnRJYTd3Y1BUb3c5bTVycVg?oc=5",
+        "publishedAt": "Thu, 02 Apr 2026 14:20:03 GMT",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "IEEE Celebrates Innovators Shaping the Future - IEEE Spectrum",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5pQ3hIamtZaERYUWRGOUcxMTRjdE4wY2daNlcyT20weWo1dzRXV3NnWUo1NGtVeVZoWUZIRFdTMTV0YTc0dWtFQnBJbXZBRkxKNm9hX2lLdHFhdlBTazVyUHFKa0xNQ2VqMVE?oc=5\" target=\"_blank\">IEEE Celebrates Innovators Shaping the Futur",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pQ3hIamtZaERYUWRGOUcxMTRjdE4wY2daNlcyT20weWo1dzRXV3NnWUo1NGtVeVZoWUZIRFdTMTV0YTc0dWtFQnBJbXZBRkxKNm9hX2lLdHFhdlBTazVyUHFKa0xNQ2VqMVE?oc=5",
+        "publishedAt": "Wed, 30 Sep 2026 18:15:25 GMT",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "This Squishy Clock Uses Pneumatic Logic to Drive Its Display - IEEE Spectrum",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iemdPakE3QjNoejFqellIQ3VxbU1TUElBNzlmcmZaQ19DMUxnQmpuU0xLU0czQjV0eWZsbThoWFZ4aElEdnB5dmU0YmU0R1ZvUF9TT3hNMnJoSmNLN04w?oc=5\" target=\"_blank\">This Squishy Clock Uses Pneumatic Logic to Drive Its Displa",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iemdPakE3QjNoejFqellIQ3VxbU1TUElBNzlmcmZaQ19DMUxnQmpuU0xLU0czQjV0eWZsbThoWFZ4aElEdnB5dmU0YmU0R1ZvUF9TT3hNMnJoSmNLN04w?oc=5",
+        "publishedAt": "Fri, 29 May 2026 07:00:00 GMT",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "Ground Robots Become the New Front In US China Tech Decoupling - IEEE Spectrum",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WQVJKcV9nR08wcTlsMTJkUVA4SlJWMXRmeHczcXIxclBQMnhVU2pNd3RYaEdWcWZQQTZXVXV2NTRCbFk1XzJEc3pSaTBfV3VTbkt6U0lES1RTVHM?oc=5\" target=\"_blank\">Ground Robots Become the New Front In US China Tech Decoupling</",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WQVJKcV9nR08wcTlsMTJkUVA4SlJWMXRmeHczcXIxclBQMnhVU2pNd3RYaEdWcWZQQTZXVXV2NTRCbFk1XzJEc3pSaTBfV3VTbkt6U0lES1RTVHM?oc=5",
+        "publishedAt": "Wed, 22 Apr 2026 12:22:40 GMT",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      }
+    ],
+    "pages": [],
+    "generatedAt": "2026-12-10T08:44:40.303Z"
+  },
+  {
+    "id": "SCIENCE_DAILY_2026-12-10",
+    "sourceCode": "SCIENCE_DAILY",
+    "publication": "Nature & Science Digest",
+    "title": "Nature & Science Daily — Research Bulletin",
+    "category": "Science & Space",
+    "language": "English",
+    "color": "#059669",
+    "date": "2026-12-10",
+    "edition": "AI Live RSS Edition",
+    "aiGenerated": true,
+    "isLiveFeed": true,
+    "aiSummary": "AI Daily Briefing (2026-12-10): Today's Nature & Science Digest edition highlights 4 curated stories in Science & Space, led by \"Breakthrough drug reverses signs of skin aging and dramatically speeds healing\". Key focus areas include academic research, policy updates, and emerging industry skills for students and faculty.",
+    "articles": [
+      {
+        "headline": "Breakthrough drug reverses signs of skin aging and dramatically speeds healing",
+        "summary": "Researchers have discovered a promising way to restore the healing power of aging skin by clearing away old, damaged cells that accumulate over time. When applied directly to the skin of older mice, a drug called ABT-263 significantly accelerated wound healing",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261209014531.htm",
+        "publishedAt": "Wed, 09 Dec 2026 04:46:59 EST",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
+        "summary": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge without requiring active tuning or extra he",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
+        "publishedAt": "Wed, 09 Dec 2026 07:04:16 EST",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "Taking fish oil? A simple switch could help you absorb 25% more omega-3s",
+        "summary": "A clinical trial found that chewable fish oil supplements delivered 25% greater overall omega-3 absorption and 50% higher peak blood levels than conventional soft-gel capsules. The findings suggest that a simple change in supplement format could help the body ",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261208005149.htm",
+        "publishedAt": "Tue, 08 Dec 2026 23:48:25 EST",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "One earthquake can trigger another thousands of miles away. Now we may know why",
+        "summary": "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away. Simulations suggest that passing seismic waves can increase fluid pressure inside geological faults, gradually weakening them with",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
+        "publishedAt": "Wed, 09 Dec 2026 07:31:22 EST",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      }
+    ],
+    "pages": [],
+    "generatedAt": "2026-12-10T08:44:38.705Z"
+  },
+  {
+    "id": "ECONOMIC_TIMES_2026-12-10",
+    "sourceCode": "ECONOMIC_TIMES",
+    "publication": "The Economic Times",
+    "title": "The Economic Times — Startups, Markets & FinTech",
+    "category": "Business & Startups",
+    "language": "English",
+    "color": "#ea580c",
+    "date": "2026-12-10",
+    "edition": "AI Live RSS Edition",
+    "aiGenerated": true,
+    "isLiveFeed": true,
+    "aiSummary": "AI Daily Briefing (2026-12-10): Today's The Economic Times edition highlights 4 curated stories in Business & Startups, led by \"Chip crunch threatens India's China challenger\". Key focus areas include academic research, policy updates, and emerging industry skills for students and faculty.",
+    "articles": [
+      {
+        "headline": "Chip crunch threatens India's China challenger",
+        "summary": "Latest coverage on \"Chip crunch threatens India's China challenger\". Open the full report or review AI key takeaways below.",
+        "url": "https://economictimes.indiatimes.com/industry/cons-products/electronics/electronics-sales-set-for-decades-worst-slump-on-chip-costs/articleshow/136604086.cms",
+        "publishedAt": "Thu, 10 Dec 2026 06:00:00 +0530",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "$14.9B in a month! India-US trade up as deal awaits",
+        "summary": "Latest coverage on \"$14.9B in a month! India-US trade up as deal awaits\". Open the full report or review AI key takeaways below.",
+        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/14-9-billion-in-a-month-india-us-trade-surges-even-as-the-big-deal-waits-in-the-wings/articleshow/136613938.cms",
+        "publishedAt": "Thu, 10 Dec 2026 13:27:49 +0530",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "SBI revises RuPay debit card charges",
+        "summary": "Latest coverage on \"SBI revises RuPay debit card charges\". Open the full report or review AI key takeaways below.",
+        "url": "https://economictimes.indiatimes.com/wealth/save/sbi-revises-rupay-debit-card-charges-for-select-account-holders-why-your-rupay-debit-card-may-attract-up-to-rs-1200-annual-maintenance-charges/articleshow/136614425.cms",
+        "publishedAt": "Thu, 10 Dec 2026 13:19:19 +0530",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "Mandir, laddus make Ayodhya a Rs 18k cr economy",
+        "summary": "Latest coverage on \"Mandir, laddus make Ayodhya a Rs 18k cr economy\". Open the full report or review AI key takeaways below.",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/from-1-5-crore-tourists-to-a-projected-rs-18000-crore-economy-how-ram-temple-and-hanuman-laddus-transformed-sleepy-ayodhya-in-7-years/articleshow/136614275.cms",
+        "publishedAt": "Thu, 10 Dec 2026 12:55:15 +0530",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      }
+    ],
+    "pages": [],
+    "generatedAt": "2026-12-10T08:44:36.821Z"
+  },
+  {
+    "id": "MIT_TECH_AI_2026-12-10",
+    "sourceCode": "MIT_TECH_AI",
+    "publication": "MIT Technology Review / AI Daily",
+    "title": "MIT Tech & AI Daily — Computing Chronicle",
+    "category": "Artificial Intelligence",
+    "language": "English",
+    "color": "#7c3aed",
+    "date": "2026-12-10",
+    "edition": "AI Live RSS Edition",
+    "aiGenerated": true,
+    "isLiveFeed": true,
+    "aiSummary": "AI Daily Briefing (2026-12-10): Today's MIT Technology Review / AI Daily edition highlights 4 curated stories in Artificial Intelligence, led by \"A landmark report forecast AI doom by 2030. We checked if it’s on track\". Key focus areas include academic research, policy updates, and emerging industry skills for students and faculty.",
+    "articles": [
+      {
+        "headline": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+        "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kok",
+        "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+        "publishedAt": "Wed, 09 Dec 2026 14:54:05 +0000",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "Fraud prevention as a catalyst for growth",
+        "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a ",
+        "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+        "publishedAt": "Wed, 09 Dec 2026 14:22:13 +0000",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "The Download: AI maps the world, and reverse game theory",
+        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega,",
+        "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+        "publishedAt": "Wed, 09 Dec 2026 13:10:00 +0000",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+        "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says",
+        "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+        "publishedAt": "Tue, 08 Dec 2026 17:00:00 +0000",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      }
+    ],
+    "pages": [],
+    "generatedAt": "2026-12-10T08:44:36.217Z"
+  },
+  {
+    "id": "INDIAN_EXPRESS_2026-12-10",
+    "sourceCode": "INDIAN_EXPRESS",
+    "publication": "The Indian Express",
+    "title": "The Indian Express — Governance & Economy",
+    "category": "Economy & Governance",
+    "language": "English",
+    "color": "#0f766e",
+    "date": "2026-12-10",
+    "edition": "AI Live RSS Edition",
+    "aiGenerated": true,
+    "isLiveFeed": true,
+    "aiSummary": "AI Daily Briefing (2026-12-10): Today's The Indian Express edition highlights 4 curated stories in Economy & Governance, led by \"YouTuber-educator Khan Sir injured in road accident in Bihar\". Key focus areas include academic research, policy updates, and emerging industry skills for students and faculty.",
+    "articles": [
+      {
+        "headline": "YouTuber-educator Khan Sir injured in road accident in Bihar",
+        "summary": "Latest coverage on \"YouTuber-educator Khan Sir injured in road accident in Bihar\". Open the full report or review AI key takeaways below.",
+        "url": "https://indianexpress.com/article/india/khan-sir-accident-bihar-injured-youtuber-educator-10999691/",
+        "publishedAt": "Thu, 10 Dec 2026 07:57:35 +0000",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "Entry to Atal Tunnel only till 4pm; Kullu DC bans vehicles towards Rohtang Pass",
+        "summary": "Latest coverage on \"Entry to Atal Tunnel only till 4pm; Kullu DC bans vehicles towards Rohtang Pass\". Open the full report or review AI key takeaways below.",
+        "url": "https://indianexpress.com/article/india/manali-travel-advisory-atal-tunnel-4pm-limit-rohtang-pass-ban-lahaul-rules-10999414/",
+        "publishedAt": "Thu, 10 Dec 2026 06:26:05 +0000",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "Four NCP (SP) MLAs skip Awhad’s dinner amid speculation over party’s political stand",
+        "summary": "Latest coverage on \"Four NCP (SP) MLAs skip Awhad’s dinner amid speculation over party’s political stand\". Open the full report or review AI key takeaways below.",
+        "url": "https://indianexpress.com/article/india/four-ncp-sp-mlas-awhad-dinner-nda-delimitation-bill-10999454/",
+        "publishedAt": "Thu, 10 Dec 2026 05:50:13 +0000",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "India news Live Updates, 10 December 2026: Kharge accuses Modi government of using delimitation to weaken opposition",
+        "summary": "Latest coverage on \"India news Live Updates, 10 December 2026: Kharge accuses Modi government of using delimitation to weaken opposition\". Open the full report or review AI key takeaways below.",
+        "url": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-10-december-2026-pm-modi-four-nation-tour-mark-carney-toronto-rally-rahul-gandhi-congress-10999386/",
+        "publishedAt": "Thu, 10 Dec 2026 05:02:07 +0000",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      }
+    ],
+    "pages": [],
+    "generatedAt": "2026-12-10T08:44:35.388Z"
+  },
+  {
+    "id": "TIMES_OF_INDIA_2026-12-10",
+    "sourceCode": "TIMES_OF_INDIA",
+    "publication": "The Times of India",
+    "title": "The Times of India — Campus & India Daily",
+    "category": "National & Campus",
+    "language": "English",
+    "color": "#dc2626",
+    "date": "2026-12-10",
+    "edition": "AI Live RSS Edition",
+    "aiGenerated": true,
+    "isLiveFeed": true,
+    "aiSummary": "AI Daily Briefing (2026-12-10): Today's The Times of India edition highlights 4 curated stories in National & Campus, led by \"Thiruparankundram row: SC bars animal sacrifice, non-veg food during Urs festival\". Key focus areas include academic research, policy updates, and emerging industry skills for students and faculty.",
+    "articles": [
+      {
+        "headline": "Thiruparankundram row: SC bars animal sacrifice, non-veg food during Urs festival",
+        "summary": "Latest coverage on \"Thiruparankundram row: SC bars animal sacrifice, non-veg food during Urs festival\". Open the full report or review AI key takeaways below.",
+        "url": "https://timesofindia.indiatimes.com/india/thiruparankundram-row-sc-bars-animal-sacrifice-non-veg-food-during-urs-festival-what-it-told-dargah-panel/articleshow/136615375.cms",
+        "publishedAt": "Thu, 10 Dec 2026 13:32:51 +0530",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "Khan Sir suffers serious injuries in Bihar road accident, to be airlifted to Delhi",
+        "summary": "Latest coverage on \"Khan Sir suffers serious injuries in Bihar road accident, to be airlifted to Delhi\". Open the full report or review AI key takeaways below.",
+        "url": "https://timesofindia.indiatimes.com/india/khan-sir-injured-in-road-accident-near-bihars-ara-shifted-for-medical-treatment/articleshow/136614487.cms",
+        "publishedAt": "Thu, 10 Dec 2026 12:50:42 +0530",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "Mitchell Starc scripts Test history, equals James Anderson's world record in Perth",
+        "summary": "Mitchell Starc achieved a milestone by equaling James Anderson's record for wickets in Test opening overs. He dismissed New Zealand's Tom Latham on the third ball of the innings. Australia posted a total of 379 runs in their first innings, highlighted by Jack ",
+        "url": "https://timesofindia.indiatimes.com/sports/cricket/news/mitchell-starc-scripts-test-history-equals-james-andersons-world-record-with-another-first-over-strike/articleshow/136614865.cms",
+        "publishedAt": "Thu, 10 Dec 2026 13:08:23 +0530",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "'Punjab CM ordered jail authorities to kill my husband': Laljit Singh Bhullar's wife",
+        "summary": "The wife of former Punjab Minister and Aam Aadmi Party (AAP) leader Laljit Singh Bhullar on Thursday alleged a conspiracy behind her husband's death, claiming he was killed on the instructions of chief minister Bhagwant Mann and two others.",
+        "url": "https://timesofindia.indiatimes.com/city/amritsar/mann-ordered-jail-authorities-to-kill-my-husband-laljit-singh-bhullars-wife-alleges-conspiracy-over-his-death/articleshow/136613761.cms",
+        "publishedAt": "Thu, 10 Dec 2026 12:39:07 +0530",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      }
+    ],
+    "pages": [],
+    "generatedAt": "2026-12-10T08:44:34.269Z"
+  },
+  {
+    "id": "THE_HINDU_2026-12-10",
+    "sourceCode": "THE_HINDU",
+    "publication": "The Hindu",
+    "title": "The Hindu — National & Academic Edition",
+    "category": "National & Policy",
+    "language": "English",
+    "color": "#1d4ed8",
+    "date": "2026-12-10",
+    "edition": "AI Live RSS Edition",
+    "aiGenerated": true,
+    "isLiveFeed": true,
+    "aiSummary": "AI Daily Briefing (2026-12-10): Today's The Hindu edition highlights 4 curated stories in National & Policy, led by \"Akhilesh Yadav demands booth-wise publication of Form-9 lists, warns of statewide agitation\". Key focus areas include academic research, policy updates, and emerging industry skills for students and faculty.",
+    "articles": [
+      {
+        "headline": "Akhilesh Yadav demands booth-wise publication of Form-9 lists, warns of statewide agitation",
+        "summary": "The Samajwadi Party chief urged the Chief Electoral Officer to publish daily, booth-wise lists of deleted voter names to ensure transparency in the electoral roll revision process",
+        "url": "https://www.thehindu.com/news/national/uttar-pradesh/akhilesh-demands-booth-wise-publication-of-form-9-lists-warns-of-statewide-agitation/article71798876.ece",
+        "publishedAt": "Thu, 10 Dec 2026 14:07:52 +0530",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "GHMC Town Planning officer absconds after Telangana ACB apprehends PA with ₹35,000 bribe",
+        "summary": "Naresh allegedly demanded and accepted ₹35,000 from a complainant through his private assistant to facilitate issuance of commencement orders for a proposed residential building",
+        "url": "https://www.thehindu.com/news/national/telangana/ghmc-town-planning-officer-absconds-after-telangana-acb-apprehends-pa-with-35000-bribe/article71798975.ece",
+        "publishedAt": "Thu, 10 Dec 2026 14:07:17 +0530",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "What is the Sagarmala scheme all about? | Explainer",
+        "summary": "Sagarmala 1.0 has undertaken 845 projects, totalling ₹6.06 lakh crore; 315 projects worth ₹1.57 lakh crore have been completed, 210 are under implementation, and 320 are in planning stage",
+        "url": "https://www.thehindu.com/news/national/what-is-the-sagarmala-scheme-all-about-explainer/article71798706.ece",
+        "publishedAt": "Thu, 10 Dec 2026 14:01:28 +0530",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      },
+      {
+        "headline": "Modi government using delimitation to weaken Opposition; 850-seat Lok Sabha will resemble Chinese legislature: Kharge",
+        "summary": "Congress leader Mallikarjun Kharge flagged concerns of gerrymandering and urged party leaders to monitor the delimitation process across all States and ensure that the interests of the party are safeguarded",
+        "url": "https://www.thehindu.com/news/national/cwc-meeting-delimitation-bill-discussion/article71798803.ece",
+        "publishedAt": "Thu, 10 Dec 2026 13:59:45 +0530",
+        "takeaway": "AI Curated Live Headline — Click Read Full Edition for structured study notes."
+      }
+    ],
+    "pages": [],
+    "generatedAt": "2026-12-10T08:44:33.377Z"
+  },
+  {
+    "date": "2026-03-13",
+    "title": "Daily Edition",
+    "edition": "Main Edition",
+    "pages": [
+      "2026-03-13-daily-edition.pdf"
+    ],
+    "uploadedAt": "2026-03-13T17:59:03.178Z"
+  },
+  {
+    "date": "2026-03-14",
+    "title": "Daily Edition",
+    "edition": "Main Edition",
+    "pages": [
+      "2026-03-14-daily-edition.pdf"
+    ],
+    "uploadedAt": "2026-03-14T04:06:31.981Z"
+  }
+]

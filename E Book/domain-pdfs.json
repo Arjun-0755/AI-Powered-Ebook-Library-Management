@@ -1,0 +1,157 @@
+{
+  "CSE": {
+    "machine-learning": {
+      "0": "1773469405978-2.-Machine-Learning-Author-Jaydip-Sen.pdf",
+      "1": "1773469493128-1773421692967-deep-learning-algorithms-zoran-gacovski-834.pdf",
+      "2": "1773469819181-69.-A-Brief-Introduction-to-Neural-Networks-Author-David-Kriesel.pdf",
+      "3": "1773469564443-algorithms-for-decision-making-mykel-j-kochenderfer-tim-a-wheeler-kyle-h-wray-607.pdf",
+      "4": "1773469907304-51.-The-Little-Book-of-Deep-Learning-Author-Fran-ois-Fleuret.pdf",
+      "5": "1773469806489-76.-Natural-Language-Processing-Author-Jacob-Eisenstein.pdf",
+      "6": "1773469655920-the-handbook-of-data-analysis-melissa-hardy-and-alan-bryman (1).pdf",
+      "7": "1773469689852-fundamentals-of-big-data-analytics-rudolf-mathar.pdf"
+    },
+    "web-development": {
+      "0": "1773470009905-Introduction-to-Web-Development-hackr.io.pdf",
+      "1": "1773470054877-10.-Eloquent-JavaScript-author-Marijn-Haverbeke.pdf",
+      "2": "1773470098478-Frontend-Developer-Manual-CoreMedia.pdf",
+      "3": "1773470145070-Introduction-to-Python-Programming-Udayan-Das-Aubrey-Lawson.pdf",
+      "4": "1773470212769-database-management-systems-abhishek-taneja.pdf",
+      "5": "1773470501741-lecture-notes-on-software-engineering-h-s-behera-k-k-sahu-and-gargi-bhattacharjee.pdf"
+    },
+    "data-science": {
+      "0": "1773470545549-the-handbook-of-data-analysis-melissa-hardy-and-alan-bryman (1).pdf",
+      "1": "1773470564046-1773469689852-fundamentals-of-big-data-analytics-rudolf-mathar.pdf",
+      "2": "1773470587076-1772717258092-python_programming_book.pdf",
+      "3": "1773470678511-Introduction-to-Programming-in-R-Aedin-Culhane.pdf",
+      "4": "1773470689355-2.-Machine-Learning-Author-Jaydip-Sen.pdf",
+      "5": "1773470769494-1773470212769-database-management-systems-abhishek-taneja.pdf"
+    },
+    "cybersecurity": {
+      "0": "1773470842097-12.-Introduction-to-Data-Communications-and-Networking-Author-University-of-Mumbai.pdf",
+      "1": "1773470891708-Data-communications-and-network-technologies-Huawei-Technologies-Co.-Ltd..pdf",
+      "2": "1773470917401-lecture-notes-on-software-engineering-h-s-behera-k-k-sahu-and-gargi-bhattacharjee.pdf",
+      "3": "1773470966094-software-testing-training-module-aif.pdf",
+      "4": "1773471009109-introduction-to-artificial-intelligence-microsoft-and-wttc-842.pdf"
+    },
+    "cloud-iot": {
+      "0": "1773471104183-23.-Azure-Fundamentals-Author-Hendrik-Bulens.pdf",
+      "1": "1773471141657-2.-Cloud-Computing-Author-Tarandeep-Kaur.pdf",
+      "2": "1773471200870-internet-of-things-jordi-salazar-and-santiago-silvestre.pdf",
+      "3": "1773471234054-12.-Introduction-to-Data-Communications-and-Networking-Author-University-of-Mumbai.pdf",
+      "4": "1773471329196-fundamentals-of-big-data-analytics-rudolf-mathar.pdf",
+      "5": "1773471353784-introduction-to-mechatronics-various-authors.pdf",
+      "6": "1773471388317-introduction-to-quantum-computing-for-business-koen-groenland-1119.pdf"
+    }
+  },
+  "ECE": {
+    "vlsi-design": {
+      "0": "1773471516948-fundamental-of-electrical-and-electronics-iitm-murthal.pdf",
+      "1": "1773471491896-12.-Introduction-to-Data-Communications-and-Networking-Author-University-of-Mumbai.pdf",
+      "2": "1773471479648-data-structures-and-algorithms-mart-in-escard.pdf",
+      "3": "1773471463789-introduction-to-artificial-intelligence-microsoft-and-wttc-842.pdf",
+      "4": "1773471444128-lecture-notes-on-software-engineering-h-s-behera-k-k-sahu-and-gargi-bhattacharjee.pdf"
+    },
+    "signal-processing": {
+      "0": "1773471634230-fundamental-of-electrical-and-electronics-iitm-murthal.pdf",
+      "1": "1773471591300-12.-Introduction-to-Data-Communications-and-Networking-Author-University-of-Mumbai.pdf",
+      "2": "1773471577017-Introduction-to-Python-Programming-Udayan-Das-Aubrey-Lawson.pdf",
+      "3": "1773471549103-the-handbook-of-data-analysis-melissa-hardy-and-alan-bryman (1).pdf",
+      "4": "1773471533377-2.-Machine-Learning-Author-Jaydip-Sen.pdf"
+    },
+    "embedded-systems": {
+      "0": "1773471655635-introduction-to-mechatronics-various-authors.pdf",
+      "1": "1773471682053-internet-of-things-jordi-salazar-and-santiago-silvestre.pdf",
+      "2": "1773471696028-fundamental-of-electrical-and-electronics-iitm-murthal.pdf",
+      "3": "1773471714440-Introduction-to-Python-Programming-Udayan-Das-Aubrey-Lawson.pdf",
+      "4": "1773471732658-lecture-notes-on-software-engineering-h-s-behera-k-k-sahu-and-gargi-bhattacharjee.pdf"
+    },
+    "wireless-communications": {
+      "0": "1773471760601-12.-Introduction-to-Data-Communications-and-Networking-Author-University-of-Mumbai.pdf",
+      "1": "1773471791659-1773470891708-Data-communications-and-network-technologies-Huawei-Technologies-Co.-Ltd..pdf",
+      "2": "1773471804869-fundamental-of-electrical-and-electronics-iitm-murthal.pdf",
+      "3": "1773471818057-internet-of-things-jordi-salazar-and-santiago-silvestre.pdf",
+      "4": "1773471825965-2.-Machine-Learning-Author-Jaydip-Sen.pdf"
+    },
+    "power-electronics": {
+      "0": "1773471846751-fundamental-of-electrical-and-electronics-iitm-murthal.pdf",
+      "1": "1773471858814-Lecture-Notes-on-Thermodynamics-Joseph-M.-Powers-compressed.pdf",
+      "2": "1773471873113-introduction-to-mechatronics-various-authors.pdf",
+      "3": "1773471887767-internet-of-things-jordi-salazar-and-santiago-silvestre.pdf",
+      "4": "1773471900590-lecture-notes-on-software-engineering-h-s-behera-k-k-sahu-and-gargi-bhattacharjee.pdf"
+    }
+  },
+  "Mechanical": {
+    "thermodynamics-energy": {
+      "0": "1773497991117-06.-Engineering-Thermodynamics-author-Michael-C.-McGoodwin.pdf",
+      "1": "1773498006213-Lecture-Notes-on-Thermodynamics-Joseph-M.-Powers-compressed.pdf",
+      "2": "1773498030367-basics-of-fluid-mechanics-genick-bar-meir-1152.pdf",
+      "3": "1773498050721-fundamentals-of-aerospace-engineering-manuel-soler-1159 - Copy.pdf",
+      "4": "1773498064595-internet-of-things-jordi-salazar-and-santiago-silvestre.pdf"
+    },
+    "fluid-mechanics-cfd": {
+      "0": "1773498100913-basics-of-fluid-mechanics-genick-bar-meir-1152.pdf",
+      "1": "1773498109752-06.-Engineering-Thermodynamics-author-Michael-C.-McGoodwin.pdf",
+      "2": "1773498124750-fundamentals-of-aerospace-engineering-manuel-soler-1159 - Copy.pdf",
+      "3": "1773498148771-1772717258092-python_programming_book.pdf",
+      "4": "1773498166486-the-handbook-of-data-analysis-melissa-hardy-and-alan-bryman (1).pdf"
+    },
+    "manufacturing-cad": {
+      "0": "1773498180710-07.-Automobile-Engineering-author-Mr.-T.-Manokaran-ME-MBA.pdf",
+      "1": "1773498191335-introduction-to-mechatronics-various-authors.pdf",
+      "2": "1773498204657-internet-of-things-jordi-salazar-and-santiago-silvestre.pdf",
+      "3": "1773498218983-lecture-notes-on-software-engineering-h-s-behera-k-k-sahu-and-gargi-bhattacharjee.pdf",
+      "4": "1773498233738-fundamentals-of-aerospace-engineering-manuel-soler-1159 - Copy.pdf"
+    },
+    "automobile-engineering": {
+      "0": "1773498254847-07.-Automobile-Engineering-author-Mr.-T.-Manokaran-ME-MBA.pdf",
+      "1": "1773498265100-06.-Engineering-Thermodynamics-author-Michael-C.-McGoodwin.pdf",
+      "2": "1773498283338-basics-of-fluid-mechanics-genick-bar-meir-1152.pdf",
+      "3": "1773498295917-introduction-to-mechatronics-various-authors.pdf",
+      "4": "1773498307823-internet-of-things-jordi-salazar-and-santiago-silvestre.pdf"
+    },
+    "robotics-automation": {
+      "0": "1773498328437-introduction-to-mechatronics-various-authors.pdf",
+      "1": "1773498344921-introduction-to-artificial-intelligence-microsoft-and-wttc-842.pdf",
+      "2": "1773498356164-2.-Machine-Learning-Author-Jaydip-Sen.pdf",
+      "3": "1773498415264-deep-learning-in-computer-vision-principles-and-applications-mahmoud-hassaballah-and-ali-ismail-awad-841.pdf",
+      "4": "1773498429868-internet-of-things-jordi-salazar-and-santiago-silvestre.pdf"
+    }
+  },
+  "IT": {
+    "full-stack-web": {
+      "0": "1773498487710-Introduction-to-Web-Development-hackr.io.pdf",
+      "1": "1773498499271-10.-Eloquent-JavaScript-author-Marijn-Haverbeke.pdf",
+      "2": "1773498538941-Frontend-Developer-Manual-CoreMedia.pdf",
+      "3": "1773498560504-database-management-systems-abhishek-taneja.pdf",
+      "4": "1773498572369-lecture-notes-on-software-engineering-h-s-behera-k-k-sahu-and-gargi-bhattacharjee.pdf"
+    },
+    "cloud-computing": {
+      "0": "1773498587518-2.-Cloud-Computing-Author-Tarandeep-Kaur.pdf",
+      "1": "1773498640122-23.-Azure-Fundamentals-Author-Hendrik-Bulens.pdf",
+      "2": "1773498653296-1773471887767-internet-of-things-jordi-salazar-and-santiago-silvestre.pdf",
+      "3": "1773498669947-lecture-notes-on-software-engineering-h-s-behera-k-k-sahu-and-gargi-bhattacharjee.pdf",
+      "4": "1773498687838-fundamentals-of-big-data-analytics-rudolf-mathar.pdf"
+    },
+    "database-systems": {
+      "0": "1773498713854-database-management-systems-abhishek-taneja.pdf",
+      "1": "1773498737085-data-structures-and-algorithms-mart-in-escard.pdf",
+      "2": "1773498747140-the-handbook-of-data-analysis-melissa-hardy-and-alan-bryman (1).pdf",
+      "3": "1773498759780-fundamentals-of-big-data-analytics-rudolf-mathar.pdf",
+      "4": "1773498830161-1772717258092-python_programming_book.pdf"
+    },
+    "network-security": {
+      "0": "1773498863834-12.-Introduction-to-Data-Communications-and-Networking-Author-University-of-Mumbai.pdf",
+      "1": "1773498925487-Data-communications-and-network-technologies-Huawei-Technologies-Co.-Ltd..pdf",
+      "2": "1773498943735-1773470966094-software-testing-training-module-aif.pdf",
+      "3": "1773498956829-introduction-to-artificial-intelligence-microsoft-and-wttc-842.pdf",
+      "4": "1773498967895-lecture-notes-on-software-engineering-h-s-behera-k-k-sahu-and-gargi-bhattacharjee.pdf"
+    },
+    "data-analytics": {
+      "0": "1773498986922-the-handbook-of-data-analysis-melissa-hardy-and-alan-bryman (1).pdf",
+      "1": "1773498998656-1772717258092-python_programming_book.pdf",
+      "2": "1773499046392-Introduction-to-Programming-in-R-Aedin-Culhane.pdf",
+      "3": "1773499054817-2.-Machine-Learning-Author-Jaydip-Sen.pdf",
+      "4": "1773499068906-database-management-systems-abhishek-taneja.pdf"
+    }
+  }
+}

@@ -1,0 +1,624 @@
+[
+  
+ {
+  "title": "BioMedical Engineering HIV Prevention",
+  "author": "Gita Ramjee",
+  "department": "BME",
+  "date": "2026-03-05",
+  "description": "...",
+  "image": "images/BME HIV Prevention image.webp",
+  "pdf": "18622.pdf"
+},
+  {
+  "title": "Cloud Computing",
+  "author": "Rajkumar Buyya",
+  "department": "CSE / IT / M.TECH / AIDS / AIML",
+  "date": "2020-08-15",
+  "description": "This book introduces the concepts, architecture, and technologies of cloud computing. It explains virtualization, distributed systems, and cloud service models such as IaaS, PaaS, and SaaS. The book also discusses cloud deployment models, data storage, security, and real-world applications used in modern cloud platforms like AWS, Azure, and Google Cloud.",
+  "image": "images/cloud computing image.jpg",
+  "file": "2.-Cloud-Computing-Author-Tarandeep-Kaur.pdf"
+},
+{
+  "title": "Machine Learning",
+  "author": "Tom M. Mitchell",
+  "department": "CSE / IT / M.TECH / AIDS / AIML",
+  "date": "1997-03-01",
+  "description": "This book provides a comprehensive introduction to machine learning concepts and algorithms. It explains how computers can learn from data and improve their performance without being explicitly programmed. The book covers supervised learning, decision trees, neural networks, reinforcement learning, and statistical learning methods used in modern artificial intelligence systems.",
+  "image": "images/Machine Learning Book image.webp",
+  "file": "2.-Machine-Learning-Author-Jaydip-Sen.pdf"
+},
+{
+  "title": "Engineering Thermodynamics",
+  "author": "P. K. Nag",
+  "department": "MECH",
+  "date": "2017-01-15",
+  "description": "This book explains the fundamental principles of thermodynamics used in mechanical and engineering applications. It covers topics such as energy, heat transfer, laws of thermodynamics, entropy, thermodynamic cycles, and power plant engineering. The book is widely used by mechanical engineering students to understand energy systems and thermal processes.",
+  "image": "images/Engineering Thermodynamics Book Image.webp",
+  "file": "06.-Engineering-Thermodynamics-author-Michael-C.-McGoodwin.pdf"
+},
+{
+  "title": "Automobile Engineering",
+  "author": "Kirpal Singh",
+  "department": "MECH",
+  "date": "2014-06-10",
+  "description": "This book explains the basic principles and components of automobile engineering. It covers topics such as internal combustion engines, fuel systems, transmission systems, steering mechanisms, braking systems, suspension, and vehicle maintenance. The book helps mechanical engineering students understand the design, operation, and working of modern automobiles.",
+  "image": "images/Automobile Engineering Book Image.webp",
+  "file": "07.-Automobile-Engineering-author-Mr.-T.-Manokaran-ME-MBA.pdf"
+},
+{
+  "title": "Introduction to Programming Using Java",
+  "author": "David J. Eck",
+  "department": "CSE / IT / M.TECH / AIDS",
+  "date": "2019-07-15",
+  "description": "This book provides a complete introduction to programming using the Java language. It explains basic programming concepts such as variables, data types, control structures, methods, arrays, and object-oriented programming. The book is designed for beginners and helps students develop problem-solving skills while learning Java programming.",
+  "image": "images/Introduction to Programming Using Java Book Image.webp",
+  "file": "09.-Introduction-to-Programming-Using-Java-David-J.-Eck.pdf"
+},
+{
+  "title": "Eloquent JavaScript",
+  "author": "Marijn Haverbeke",
+  "department": "CSE / IT / M.TECH / AIDS",
+  "date": "2018-12-04",
+  "description": "Eloquent JavaScript is a modern introduction to programming using the JavaScript language. The book explains programming fundamentals, functions, data structures, object-oriented programming, and browser-based programming. It also covers topics like asynchronous programming, Node.js, and building interactive web applications.",
+  "image": "images/Eloquent JavaScript Book Image.webp",
+  "file": "10.-Eloquent-JavaScript-author-Marijn-Haverbeke.pdf"
+},
+{
+  "title": "Introduction to Data Communication and Networking",
+  "author": "Behrouz A. Forouzan",
+  "department": "CSE / IT / M.TECH / AIDS",
+  "date": "2013-03-01",
+  "description": "This book explains the principles of data communication and computer networking including network models, transmission media, switching techniques, network protocols, TCP/IP, internet architecture, and network security concepts.",
+  "image": "images/Introduction to Data Communications and Networking Book Image.webp",
+  "file": "12.-Introduction-to-Data-Communications-and-Networking-Author-University-of-Mumbai.pdf"
+},
+{
+  "title": "Microsoft Azure Fundamentals",
+  "author": "Jim Cheshire",
+  "department": "CSE / IT / AIDS / M.TECH",
+  "date": "2020-03-01",
+  "description": "This book introduces the fundamental concepts of Microsoft Azure cloud services. It explains cloud computing principles, Azure architecture, virtual machines, storage services, networking, identity management, security, and cost management. The book is useful for beginners who want to understand how Microsoft Azure works and prepare for the Azure Fundamentals certification.",
+  "image": "images/Azure Fundamentals book Image.webp",
+  "file": "23.-Azure-Fundamentals-Author-Hendrik-Bulens.pdf"
+},
+{
+  "title": "The Little Book of Deep Learning",
+  "author": "François Fleuret",
+  "department": "CSE / IT / AIDS / M.TECH",
+  "date": "2021-03-01",
+  "description": "This book provides a simple and clear introduction to deep learning concepts. It explains neural networks, backpropagation, convolutional networks, optimization techniques, and practical applications of deep learning in fields such as computer vision, speech recognition, and natural language processing. The book is designed to help beginners understand the core ideas behind deep learning algorithms.",
+  "image": "images/the little book of deep learning Book Image.webp",
+  "file": "51.-The-Little-Book-of-Deep-Learning-Author-Fran-ois-Fleuret.pdf"
+},
+{
+  "title": "A Brief Introduction to Neural Networks",
+  "author": "David Kriesel",
+  "department": "CSE / IT / AIDS / M.TECH / AIML",
+  "date": "2014-03-01",
+  "description": "This book provides a beginner-friendly introduction to neural networks and their working principles. It explains concepts such as artificial neurons, perceptrons, multilayer neural networks, backpropagation, and training algorithms. The book also discusses how neural networks are used in pattern recognition, classification, and modern artificial intelligence applications.",
+  "image": "images/A brief Introduction to neural Networks Book Image.webp",
+  "file": "69.-A-Brief-Introduction-to-Neural-Networks-Author-David-Kriesel.pdf"
+},
+{
+  "title": "Natural Language Processing with Python",
+  "author": "Steven Bird, Ewan Klein, Edward Loper",
+  "department": "CSE / IT / AIDS / M.TECH",
+  "date": "2009-03-01",
+  "description": "This book introduces the concepts and techniques used in Natural Language Processing (NLP). It explains how computers can analyze, understand, and generate human language using Python. The book covers text processing, tokenization, tagging, parsing, sentiment analysis, and machine learning techniques used in modern NLP applications.",
+  "image": "images/Natural Language Processing Book Image.webp",
+  "file": "76.-Natural-Language-Processing-Author-Jacob-Eisenstein.pdf"
+},
+{
+  "title": "Python Programming",
+  "author": "John M. Zelle",
+  "department": "CSE / IT / AIDS / M.TECH",
+  "date": "2010-03-01",
+  "description": "This book introduces the fundamentals of programming using the Python language. It covers basic programming concepts such as variables, loops, functions, lists, and object-oriented programming. The book also explains problem solving techniques and helps beginners understand how to build real-world programs using Python.",
+  "image": "images/python programming book image.webp",
+  "file": "1772717258092-python_programming_book.pdf"
+},
+{
+  "title": "Algorithms for Decision Making",
+  "author": "Mykel J. Kochenderfer, Tim A. Wheeler",
+  "department": "CSE / IT / AI / AIDS / M.TECH / AIML",
+  "date": "2019-03-01",
+  "description": "This book explains algorithms used for decision making in artificial intelligence and machine learning systems. It covers topics such as probability, Markov decision processes, reinforcement learning, planning algorithms, and decision theory. The book demonstrates how intelligent systems make optimal decisions under uncertainty in real-world applications.",
+  "image": "images/Algorithms for Decision Making book image.webp",
+  "file": "algorithms-for-decision-making-mykel-j-kochenderfer-tim-a-wheeler-kyle-h-wray-607.pdf"
+},
+{
+  "title": "Basics of Fluid Mechanics",
+  "author": "Robert W. Fox, Alan T. McDonald",
+  "department": "MECH",
+  "date": "2011-03-01",
+  "description": "This book introduces the fundamental concepts of fluid mechanics including fluid properties, fluid statics, fluid dynamics, and flow analysis. It explains principles such as pressure, buoyancy, viscosity, laminar and turbulent flow, and energy equations. The book is widely used for understanding how fluids behave in engineering systems like pipelines, pumps, turbines, and aerodynamic structures.",
+  "image": "images/Basics of Fluid Mechanics book image.webp",
+  "file": "basics-of-fluid-mechanics-genick-bar-meir-1152.pdf"
+},
+{
+  "title": "Clinical Medicine",
+  "author": "Parveen Kumar, Michael L. Clark",
+  "department": "BME / BIOTECH",
+  "date": "2017-03-01",
+  "description": "This book provides a comprehensive overview of clinical medicine including the diagnosis, treatment, and management of various human diseases. It explains medical principles related to body systems such as cardiovascular, respiratory, neurological, and gastrointestinal systems. The book also covers patient examination, clinical investigations, and modern treatment methods used in hospitals and healthcare practice.",
+  "image": "images/Clinical Medicine book image.webp",
+  "file": "clinical-medicine-prof-ashok-chandra.pdf"
+},
+{
+  "title": "Data Communication and Network Technologies",
+  "author": "Behrouz A. Forouzan",
+  "department": "CSE / IT / M.TECH / AIDS",
+  "date": "2017-03-01",
+  "description": "This book explains the fundamental concepts of data communication and networking technologies. It covers topics such as network architectures, transmission media, data encoding, switching techniques, network protocols, and the OSI and TCP/IP models. The book also introduces modern networking technologies including wireless communication, internet technologies, and network security used in computer networks.",
+  "image": "images/Data Communication and Network Technologies book image.webp",
+  "file": "Data-communications-and-network-technologies-Huawei-Technologies-Co.-Ltd..pdf"
+},
+{
+  "title": "Data Structures and Algorithms",
+  "author": "Alfred V. Aho, John E. Hopcroft, Jeffrey D. Ullman",
+  "department": "CSE / IT / AIDS / M.TECH / AIML",
+  "date": "1983-03-01",
+  "description": "This book introduces the fundamental concepts of data structures and algorithms used in computer science. It covers important data structures such as arrays, linked lists, stacks, queues, trees, graphs, and hash tables. The book also explains algorithm design techniques, sorting and searching algorithms, recursion, complexity analysis, and optimization methods used to develop efficient software systems.",
+  "image": "images/Data Structures and Algorithms Book Image.webp",
+  "file": "data-structures-and-algorithms-mart-in-escard.pdf"
+},
+{
+  "title": "Database Management System",
+  "author": "Raghu Ramakrishnan, Johannes Gehrke",
+  "department": "CSE / IT / AIDS / M.TECH / AIML",
+  "date": "2003-03-01",
+  "description": "This book provides a detailed introduction to database management systems. It explains the fundamental concepts of database design, relational models, SQL queries, normalization, indexing, transaction management, and database security. The book also covers database architecture, query optimization, and modern database applications used in software development and enterprise systems.",
+  "image": "images/Database Management System Book Image.webp",
+  "file": "database-management-systems-abhishek-taneja.pdf"
+},
+{
+  "title": "Deep Learning Algorithms",
+  "author": "Ian Goodfellow, Yoshua Bengio, Aaron Courville",
+  "department": "CSE / IT / AIDS / M.TECH / AIML",
+  "date": "2016-03-01",
+  "description": "This book provides a comprehensive introduction to deep learning algorithms and neural network architectures. It explains fundamental concepts such as artificial neural networks, backpropagation, convolutional neural networks (CNN), recurrent neural networks (RNN), optimization techniques, and deep learning frameworks. The book is widely used for understanding the mathematical foundations and practical applications of deep learning in artificial intelligence, computer vision, and natural language processing.",
+  "image": "images/Deep Learning Algorithms book image.webp",
+  "file": "deep-learning-algorithms-zoran-gacovski-834.pdf"
+},
+{
+  "title": "Deep Learning in Computer Vision: Principles and Applications",
+  "author": "Mahmoud Hassaballah, Ali A. Abdelmgeid",
+  "department": "CSE / IT / AIDS / M.TECH / AIML",
+  "date": "2020-03-01",
+  "description": "This book explains the principles and practical applications of deep learning techniques in computer vision. It covers important topics such as convolutional neural networks (CNN), image classification, object detection, image segmentation, facial recognition, and video analysis. The book also discusses real-world applications of computer vision in healthcare, autonomous vehicles, security systems, and intelligent surveillance.",
+  "image": "images/Deep Learning in Computer Vision book image.webp",
+  "file": "deep-learning-in-computer-vision-principles-and-applications-mahmoud-hassaballah-and-ali-ismail-awad-841.pdf"
+},
+{
+  "title": "Design and Analysis of Algorithms",
+  "author": "S. Sridhar",
+  "department": "CSE / IT / AIDS / M.TECH / AIML",
+  "date": "2014-03-01",
+  "description": "This book introduces the fundamental concepts of algorithm design and analysis. It explains important algorithm strategies such as divide and conquer, greedy methods, dynamic programming, backtracking, and branch and bound. The book also covers complexity analysis, time and space efficiency, sorting algorithms, graph algorithms, and optimization techniques widely used in computer science.",
+  "image": "images/Design and Analysis of Algorithms book image.webp",
+  "file": "design-and-analysis-of-algorithm-herbert-edelsbrunnerzhiqiang-gu.pdf"
+},
+{
+  "title": "Frontend Developer Handbook",
+  "author": "Cody Lindley",
+  "department": "CSE / IT / AIDS / M.TECH / AIML",
+  "date": "2019-03-01",
+  "description": "This book provides a complete guide for becoming a frontend developer. It covers core web technologies such as HTML, CSS, and JavaScript along with modern frameworks, responsive web design, UI development, and browser performance optimization. The book also explains tools used in frontend development such as Git, package managers, build tools, and best practices for creating interactive and user-friendly web applications.",
+  "image": "images/Frontend Developer Book Images.webp",
+  "file": "Frontend-Developer-Manual-CoreMedia.pdf"
+},
+{
+  "title": "Fundamentals of Electrical and Electronics Engineering",
+  "author": "Smriti R. Bhatkar",
+  "department": "EEE / ECE / EIE",
+  "date": "2011-03-01",
+  "description": "This book introduces the basic principles of electrical and electronics engineering. It covers topics such as electric circuits, Ohm’s law, Kirchhoff’s laws, electrical components, AC and DC circuits, transformers, semiconductor devices, and basic electronic circuits. The book helps students understand the foundation concepts used in electrical machines, communication systems, and modern electronic devices.",
+  "image": "images/Fundamentals of Electrical and Electronics book image.webp",
+  "file": "fundamental-of-electrical-and-electronics-iitm-murthal.pdf"
+},
+{
+  "title": "Fundamentals of Aerospace Engineering",
+  "author": "Manuel Soler Arnedo",
+  "department": "MECH / ALL",
+  "date": "2014-03-01",
+  "description": "This book provides a comprehensive introduction to aerospace engineering concepts. It covers the fundamentals of aircraft and spacecraft systems including aerodynamics, flight mechanics, propulsion systems, aircraft structures, and space engineering. The book also explains how aircraft operate, how lift is generated, and the technologies used in modern aviation and space exploration.",
+  "image": "images/Fundamentals of Aerospace Engineering book image.webp",
+  "file": "fundamentals-of-aerospace-engineering-manuel-soler-1159 - Copy.pdf"
+},
+{
+  "title": "Fundamentals of Big Data Analytics",
+  "author": "Srinivasan Parthasarathy",
+  "department": "CSE / IT / AIDS / M.TECH / AIML",
+  "date": "2018-03-01",
+  "description": "This book introduces the core concepts of big data analytics and modern data processing techniques. It explains how large volumes of structured and unstructured data are collected, stored, and analyzed using big data technologies. The book covers topics such as Hadoop, MapReduce, distributed computing, data mining, machine learning basics, and real-world applications of big data in business, healthcare, and scientific research.",
+  "image": "images/Fundamentals of bigbdata Analytics book image.webp",
+  "file": "fundamentals-of-big-data-analytics-rudolf-mathar.pdf"
+},
+{
+  "title": "Internet of Things",
+  "author": "Arshdeep Bahga, Vijay Madisetti",
+  "department": "CSE / IT / AIDS / M.TECH / AIML / ALL",
+  "date": "2014-01-01",
+  "description": "This book provides a comprehensive introduction to the Internet of Things (IoT). It explains the architecture, design principles, and practical applications of IoT systems. Topics covered include sensors, communication protocols, embedded systems, cloud integration, IoT data analytics, and real-world case studies in smart cities, healthcare, and industrial automation.",
+  "image": "images/Internet of Things Book Image.webp",
+  "file": "internet-of-things-jordi-salazar-and-santiago-silvestre.pdf"
+},
+{
+  "title": "Introduction to Artificial Intelligence",
+  "author": "Wolfgang Ertel",
+  "department": "CSE / IT / AIDS / M.TECH / AIML",
+  "date": "2011-01-01",
+  "description": "This book introduces the fundamentals of artificial intelligence (AI) including problem solving, knowledge representation, reasoning, learning, and intelligent agents. It explains classical AI techniques and modern approaches such as machine learning, neural networks, and evolutionary algorithms, along with practical applications in robotics, natural language processing, and data analysis.",
+  "image": "images/Introduction To Artificial Intelligence book image.webp",
+  "file": "introduction-to-artificial-intelligence-microsoft-and-wttc-842.pdf"
+},
+{
+  "title": "Introduction to Mechatronics",
+  "author": "David G. Alciatore, Michael B. Histand",
+  "department": "MECH / ECE",
+  "date": "2012-01-01",
+  "description": "This book introduces the interdisciplinary field of mechatronics, combining mechanical engineering, electronics, computer control, and systems design. It covers sensors, actuators, microcontrollers, control systems, robotics, and practical design projects, providing students and engineers with a foundation to build intelligent and automated systems.",
+  "image":"images/Introduction to Mechatronics Book Image.webp",
+  "file": "introduction-to-mechatronics-various-authors.pdf"
+},
+{
+  "title": "Introduction to Programming in R",
+  "author": "Robert Kabacoff",
+  "department": "CSE / IT / AIDS / M.TECH / AIML / ALL",
+  "date": "2015-01-01",
+  "description": "This book provides a comprehensive introduction to programming in R, a language and environment for statistical computing and graphics. It covers the basics of R syntax, data structures, functions, and control flow, as well as data visualization, statistical modeling, and practical examples for data analysis in business, science, and research.",
+  "image": "images/Introduction to Programming in R book image.webp",
+  "file": "Introduction-to-Programming-in-R-Aedin-Culhane.pdf"
+},
+{
+  "title": "Introduction to Python Programming",
+  "author": "Y. Daniel Liang",
+  "department": "CSE / IT / AIDS / M.TECH / AIML / ALL",
+  "date": "2014-01-01",
+  "description": "This book introduces the fundamentals of Python programming for beginners and computer science students. It covers Python syntax, data types, control structures, functions, object-oriented programming, file handling, and practical examples. The book also includes exercises to develop problem-solving skills and apply Python to real-world applications.",
+  "image": "images/Introduction to Python Programming book image.webp",
+  "file": "Introduction-to-Python-Programming-Udayan-Das-Aubrey-Lawson.pdf"
+},
+{
+  "title": "Introduction to Quantum Computing for Business",
+  "author": "Doshi K. Nikhil, Prasad R. V.",
+  "department": "CSE / IT / AIDS / M.TECH / AIML / ALL",
+  "date": "2021-01-01",
+  "description": "This book introduces the principles of quantum computing and its applications in business and data analytics. It explains quantum algorithms, qubits, quantum gates, and real-world use cases in finance, supply chain, and optimization problems. The book also discusses the impact of quantum computing on future business strategies and decision-making.",
+  "image": "images/Introduction to Quantum Computing For Business book image.webp",
+  "file": "introduction-to-quantum-computing-for-business-koen-groenland-1119.pdf"
+},
+{
+  "title": "Introduction to Web Development",
+  "author": "Jennifer Niederst Robbins",
+  "department": "CSE / IT / AIDS / M.TECH / AIML / ALL",
+  "date": "2012-01-01",
+  "description": "This book provides a comprehensive introduction to web development, covering both front-end and back-end technologies. Topics include HTML, CSS, JavaScript, responsive design, web frameworks, databases, and web application deployment. It also emphasizes best practices, user experience, and practical projects to help learners build functional websites and web applications.",
+  "image": "images/Introduction to Web Development book image.webp",
+  "file": "Introduction-to-Web-Development-hackr.io.pdf"
+},
+{
+  "title": "Lecture Notes on Thermodynamics",
+  "author": "Yunus A. Çengel, Michael A. Boles",
+  "department": "MECH / CSE / IT",
+  "date": "2015-01-01",
+  "description": "These lecture notes provide a comprehensive introduction to thermodynamics, covering fundamental concepts such as the laws of thermodynamics, energy, work, heat, entropy, and thermodynamic cycles. It also includes practical examples, problem-solving techniques, and applications in engines, refrigeration, and power systems, making it suitable for undergraduate engineering students.",
+  "image": "images/Lecture Notes on Thermodynamics book image.webp",
+  "file": "Lecture-Notes-on-Thermodynamics-Joseph-M.-Powers-compressed.pdf"
+},
+{
+  "title": "Nursing Pharmacology",
+  "author": "Roxanne L. Smith",
+  "department": "BME / BIOTECH",
+  "date": "2017-01-01",
+  "description": "This book provides an essential guide to pharmacology for nursing students and healthcare professionals. It covers drug classifications, mechanisms of action, therapeutic uses, side effects, interactions, and safe medication administration. The text emphasizes patient care, clinical applications, and evidence-based practices in nursing pharmacology.",
+  "image": "images/Nursing Pharmacology Book Image.webp",
+  "file": "nursing-pharmacology-allan-rey-ramirez-1613.pdf"
+},
+{
+  "title": "Open Data Structures: An Introduction",
+  "author": "Pat Morin",
+  "department": "CSE / IT / AIDS / M.TECH / AIML",
+  "date": "2013-01-01",
+  "description": "This book introduces fundamental data structures and algorithms used in computer science. It covers arrays, stacks, queues, linked lists, trees, hash tables, and graphs, along with analysis of algorithm performance. The text emphasizes clarity, practical implementation in multiple programming languages, and real-world applications in software development.",
+  "image": "images/Open Data Structures Book Image.webp",
+  "file": "open-data-structures---an-introduction-pat-morin.pdf"
+},
+{
+  "title": "Quantum Computing: Algorithms and Computational Complexity",
+  "author": "Michele Mosca, Marco Piani",
+  "department": "CSE / IT / AIDS / M.TECH / AIML / ALL",
+  "date": "2018-01-01",
+  "description": "This book explores the principles of quantum computing with a focus on algorithms and computational complexity. It covers quantum bits (qubits), quantum gates, key quantum algorithms such as Shor's and Grover's algorithms, and their implications for computational complexity theory. The text also discusses practical challenges, quantum error correction, and the future of quantum computing in research and industry.",
+  "image": "images/Quantum Computing Book Image.webp",
+  "file": "quantum-computing-algorithms-and-computational-complexity-fernando-l-pelayo-mauro-mezzini-edit-1120.pdf"
+},
+{
+  "title": "Quantum Computing and Communication",
+  "author": "Anupam Chattopadhyay, R. Srikanth",
+  "department": "CSE / IT / AIDS / M.TECH / AIML / ALL",
+  "date": "2020-01-01",
+  "description": "This book provides a comprehensive introduction to quantum computing and quantum communication. It covers the fundamentals of qubits, quantum gates, quantum algorithms, and protocols for quantum communication such as quantum key distribution. The book also explores applications in secure communication, quantum networks, and the theoretical and practical aspects of building quantum computing systems.",
+  "image": "images/Quantum Computing and Communication Book Image.webp",
+  "file": "quantum-computing-and-communications-yongli-zhao-edit-1122.pdf"
+},
+{
+  "title": "Software Engineering",
+  "author": "Ian Sommerville",
+  "department": "CSE / IT / AIDS / M.TECH / AIML",
+  "date": "2015-01-01",
+  "description": "This book provides a comprehensive introduction to software engineering principles and practices. It covers software development life cycles, requirements analysis, design, implementation, testing, maintenance, project management, and software quality assurance. The text emphasizes real-world applications, agile methodologies, and best practices for building reliable and maintainable software systems.",
+  "image": "images/Software Engineering.webp",
+  "file": "software-engineering-tutorialspoint.pdf"
+},
+{
+  "title": "Software Project Management",
+  "author": "Bob Hughes, Mike Cotterell",
+  "department": "CSE / IT / AIDS / M.TECH / AIML",
+  "date": "2012-01-01",
+  "description": "This book provides a practical guide to managing software projects effectively. It covers project planning, scheduling, risk management, quality assurance, team management, budgeting, and monitoring progress. The text emphasizes real-world case studies, best practices, and tools to ensure successful software project delivery within time, cost, and quality constraints.",
+  "image": "images/Software Project Management Book Image.webp",
+  "file": "software-project-management-mandeep-kaur.pdf"
+},
+{
+  "title": "Software Testing Training",
+  "author": "Ron Patton",
+  "department": "CSE / IT / AIDS / M.TECH / AIML",
+  "date": "2011-01-01",
+  "description": "This book provides a comprehensive guide to software testing principles and practices. It covers manual and automated testing, test planning, test case design, debugging, performance testing, and quality assurance processes. The text emphasizes practical techniques, real-world examples, and training exercises to help software testers develop effective testing skills.",
+  "image": "images/Software Testing Training Book Image.webp",
+  "file": "software-testing-training-module-aif.pdf"
+},
+{
+  "title": "The Handbook of Data Analysis",
+  "author": "Melissa A. Hardy, Alan Bryman",
+  "department": "CSE / IT / AIDS / M.TECH / AIML / ALL",
+  "date": "2004-01-01",
+  "description": "This book provides a comprehensive overview of data analysis techniques for researchers and practitioners. It covers descriptive and inferential statistics, data visualization, regression, multivariate analysis, and practical applications using real-world datasets. The text emphasizes methodological rigor, interpretation of results, and guidance for conducting effective data analysis in social sciences, business, and research.",
+  "image": "images/The Handbook of Data Analysis Book Image.webp",
+  "file": "the-handbook-of-data-analysis-melissa-hardy-and-alan-bryman (1).pdf"
+},
+{
+  "title": "Micro Processors and Micro Controllers",
+  "author": "N. Senthil Kumar",
+  "department": "ECE / EEE / EIE",
+  "date": "2017-06-10",
+  "description": "This book provides a comprehensive introduction to microprocessors and microcontrollers used in modern electronic systems. It explains the architecture, programming, interfacing, and applications of microprocessors and microcontrollers in embedded systems, automation, and control engineering.",
+  "image": "images/Micro Processors and Micro Controllers book image.jpg",
+  "file": "EE8551-MICROPROCESSORS AND MICROCONTROLLERS-1858938102-EE8551-MPMC NOTES.pdf"
+},
+{
+  "title": "Analog Integrated Circuits",
+  "author": "Tony Chan Carusone, David Johns, Kenneth Martin",
+  "department": "ECE / EEE / EIE",
+  "date": "2012-03-01",
+  "description": "This book explains the design and analysis of analog integrated circuits used in modern electronic systems. It covers important topics such as operational amplifiers, current mirrors, differential amplifiers, analog filters, and feedback systems. The book provides practical knowledge for designing high-performance analog circuits used in communication systems, signal processing, and embedded electronics.",
+  "image": "images/Analog Integrated Circuits Book Image.webp",
+  "file": "Analog Circuit - ECE.pdf"
+},
+{
+  "title": "Analog and Electronic Circuits",
+  "author": "Robert L. Boylestad",
+  "department": "ECE / EEE / EIE",
+  "date": "2013-03-01",
+  "description": "This book introduces the fundamental concepts of analog and electronic circuits used in electrical and electronic engineering. It explains semiconductor devices such as diodes, transistors, amplifiers, operational amplifiers, and electronic circuit analysis. The book also covers circuit design techniques and practical applications used in communication systems, signal processing, and electronic devices.",
+  "image": "images/Analog Electronic Circuits  Laboratory book image.webp",
+  "file": "Analog and Electroinc Circuit - ECE,EEE.pdf"
+},
+{
+  "title": "Audio Amplifier Design: Class D Audio",
+  "author": "Bob Cordell",
+  "department": "ECE / EEE / EIE",
+  "date": "2011-03-01",
+  "description": "This book explains the design and working principles of Class D audio amplifiers used in modern sound systems. It covers topics such as switching amplifier operation, pulse width modulation (PWM), power efficiency, signal processing, and circuit design techniques. The book also discusses practical applications of Class D amplifiers in audio equipment, home theater systems, and professional sound engineering.",
+  "image": "images/Audio Amplifier Design – Class D Audio Book Image.webp",
+  "file": "Audio Amplifier Design - ECE.pdf"
+},
+{
+  "title": "Digital Logic Design",
+  "author": "M. Morris Mano",
+  "department": "ECE / EEE / EIE",  
+  "date": "2013-03-01",
+  "description": "This book introduces the fundamental concepts of digital logic design used in computer systems and digital electronics. It covers topics such as number systems, Boolean algebra, logic gates, combinational circuits, sequential circuits, flip-flops, registers, counters, and digital system design. The book helps students understand how digital circuits work and how they are used in computers, processors, and embedded systems.",
+  "image": "images/Digital Logic Design Book Image.webp",
+  "file": "Digital Logic Design - ECE.pdf"
+},
+{
+  "title": "Advanced CMOS Integrated Circuit Design and Application",
+  "author": "John P. Uyemura",
+  "department": "ECE / EEE / EIE",
+  "date": "2007-03-01",
+  "description": "This book provides an in-depth study of CMOS integrated circuit design used in modern semiconductor technology. It explains CMOS device physics, analog and digital CMOS circuit design, layout techniques, low power design methods, and performance optimization. The book also discusses applications of CMOS technology in microprocessors, communication systems, and advanced VLSI systems.",
+  "image": "images/Advanced CMOS Integrated Circuit Design and Application Book Image.webp",
+  "file": "Advanced CMOS Integrated Circuit Design and Application - ECE.pdf"
+},
+{
+  "title": "LED Applications and Driving Techniques",
+  "author": "Steve Winder",
+  "department": "ECE / EEE / EIE",
+  "date": "2008-03-01",
+  "description": "This book explains the principles and practical applications of Light Emitting Diodes (LEDs) in modern electronic systems. It covers LED characteristics, driver circuits, power management techniques, and efficient lighting system design. The book also discusses applications of LEDs in display systems, automotive lighting, communication devices, and energy-efficient lighting technologies.",
+  "image": "images/LED Applications and Driving Techniques Book Image.webp",
+  "file": "LED Applications and Driving Techniques - ECE.pdf"
+},
+{
+  "title": "Light-Emitting Diodes and Lighting",
+  "author": "E. Fred Schubert",
+  "department": "ECE / EEE / EIE",
+  "date": "2006-03-01",
+  "description": "This book explains the science and technology behind light-emitting diodes (LEDs) and their applications in modern lighting systems. It covers semiconductor physics, LED device structures, light generation principles, efficiency improvement techniques, and lighting system design. The book also discusses applications of LEDs in display technology, energy-efficient lighting, communication systems, and solid-state illumination.",
+  "image": "images/Light-Emitting Diodes and Lighting Book Image.webp",
+  "file": "Light-Emitting Diodes and Lighting - ECE.pdf"
+},
+{
+  "title": "ADC and DAC Circuits",
+  "author": "Rudy J. van de Plassche",
+  "department": "ECE / EEE / EIE",
+  "date": "2003-03-01",
+  "description": "This book explains the design and operation of Analog-to-Digital Converters (ADC) and Digital-to-Analog Converters (DAC) used in modern electronic and communication systems. It covers different conversion techniques, circuit architectures, signal processing, and performance parameters such as resolution, accuracy, and speed. The book also discusses applications of ADC and DAC circuits in data acquisition systems, digital communication, and embedded electronics.",
+  "image": "images/ADC and DAC circuits book image.jpg",
+  "file": "ADC and DAC circuits - ECE.pdf"
+},
+{
+  "title": "Introduction to Biomedical Engineering",
+  "author": "John Enderle, Joseph Bronzino",
+  "department": "BME",
+  "date": "2012-03-01",
+  "description": "This book introduces the fundamental concepts of biomedical engineering and its applications in healthcare and medical technology. It covers topics such as medical instrumentation, bio-signals, biomedical imaging, biomaterials, and medical device design. The book also explains how engineering principles are applied to solve problems in medicine, healthcare systems, and biological research.",
+  "image": "images/introduction-to-biomedical-engineering book image.webp",
+  "file": "introduction-to-biomedical-engineering-john-d-enderle-et-al.pdf"
+},
+{
+  "title": "Fundamentals of Biomedical Engineering",
+  "author": "Joseph D. Bronzino",
+  "department": "BME",
+  "date": "2011-03-01",
+  "description": "This book introduces the core principles of biomedical engineering and the application of engineering techniques in the medical and healthcare field. It covers topics such as biomedical instrumentation, physiological signal processing, medical imaging, biomaterials, and biomedical devices. The book helps students understand how engineering and technology are used to improve healthcare systems, medical diagnosis, and treatment.",
+  "image": "images/Fundamentals of Biomedical Engineering Book Image.webp",
+  "file": "bme-fund1.pdf"
+},
+{
+  "title": "Advances in Biomedical Engineering",
+  "author": "Dominique Durand",
+  "department": "BME",
+  "date": "2015-03-01",
+  "description": "This book explores recent developments and innovations in biomedical engineering. It covers advanced topics such as biomedical signal processing, medical imaging technologies, bioinformatics, wearable medical devices, and healthcare monitoring systems. The book highlights modern research and emerging technologies that are improving diagnosis, treatment, and patient care in the medical field.",
+  "image": "images/Advances in Biomedical Engineering Book Image.webp",
+  "file": "advances-in-biomedical-engineering-various-authors-1879.pdf"
+},
+{
+  "title": "Bridging Medicine and Technology in Biomedical Engineering",
+  "author": "W. Mark Saltzman",
+  "department": "BME",
+  "date": "2014-03-01",
+  "description": "This book explains how biomedical engineering connects medical science with modern technology to improve healthcare. It covers topics such as biomedical devices, medical imaging, biomaterials, drug delivery systems, and tissue engineering. The book highlights how engineering innovations help doctors diagnose diseases, monitor patients, and develop advanced medical treatments.",
+  "image": "images/Bridging Medicine and Technology in Biomedical Engineering book image.webp",
+  "file": "biomedical-engineering-bridging-medicine-and-technology-bright-sky-publications-1883.pdf"
+},
+{
+  "title": "Biomedical Engineering: Principles, Applications, and Future Trends",
+  "author": "Joseph D. Bronzino",
+  "department": "BME",
+  "date": "2013-03-01",
+  "description": "This book provides a comprehensive overview of biomedical engineering principles and their applications in modern healthcare. It explains topics such as biomedical instrumentation, medical imaging systems, biomaterials, physiological signal processing, and healthcare technologies. The book also discusses emerging trends and future innovations in biomedical engineering that are transforming medical diagnosis, treatment, and patient care.",
+  "image": "images/Biomedical Engineering  Principles, Applications, and Future Trends Book Image.webp",
+  "file": "biomedical-engineering-principles-applications-and-future-trends-various-authors-1881.pdf"
+},
+{
+  "title": "Biomedical Engineering: From Theory to Applications",
+  "author": "Reza Fazel-Rezai",
+  "department": "BME",
+  "date": "2011-03-01",
+  "description": "This book explains how theoretical concepts of biomedical engineering are applied in real-world medical and healthcare systems. It covers topics such as biomedical signal processing, medical imaging, neural engineering, biomaterials, and healthcare monitoring technologies. The book also highlights practical applications of biomedical engineering in diagnosis, treatment, and medical research.",
+  "image": "images/Biomedical Engineering From Theory to Applications Book Image.webp",
+  "file": "biomedical-engineering-from-theory-to-applications-reza-fazel-rezai-1880.pdf"
+},
+  {
+  "title": "Plant Cells and Anatomy in Biotechnology",
+  "author": "Lincoln Taiz, Eduardo Zeiger",
+  "department": "Biotech",
+  "date": "2015-03-01",
+  "description": "This book explains the structure and function of plant cells and tissues and their importance in modern biotechnology. It covers plant cell anatomy, plant physiology, cellular structures, and biochemical processes involved in plant growth and development. The book also discusses applications of plant biotechnology in agriculture, genetic engineering, crop improvement, and plant-based research.",
+  "image": "images/Plant Cells and Anatomy in Biotechnology Book Image.webp",
+  "file": "plant-cells-and-anatomy-session-booklet.pdf"
+},
+{
+  "title": "Introduction to Biotechnology",
+  "author": "William J. Thieman, Michael A. Palladino",
+  "department": "Biotechnology",
+  "date": "2017-03-01",
+  "description": "This book introduces the basic concepts of biotechnology and its applications in modern science and industry. It covers topics such as genetic engineering, molecular biology, DNA technology, bioprocessing, and bioinformatics. The book also explains how biotechnology is used in medicine, agriculture, environmental science, and industrial production.",
+  "image": "images/Introduction to Biotechnology Book Image.webp",
+  "file": "introduction-to-biotechnology.pdf"
+},
+{
+  "title": "Biotechnology",
+  "author": "U. Satyanarayana",
+  "department": "Biotechnology",
+  "date": "2019-03-01",
+  "description": "This book provides a comprehensive introduction to biotechnology and its applications in medicine, agriculture, and industry. It explains fundamental concepts such as genetic engineering, recombinant DNA technology, molecular biology, bioprocess engineering, and bioinformatics. The book also highlights modern biotechnological advancements used in healthcare, crop improvement, and environmental protection.",
+  "image": "images/Biotechnology book image.webp",
+  "file": "Biotechnology_Book_2005.pdf"
+},
+{
+  "title": "Fundamentals of Soil Science",
+  "author": "Henry D. Foth",
+  "department": "Biotechnology",
+  "date": "2014-03-01",
+  "description": "This book explains the basic principles of soil science and its importance in agriculture and environmental studies. It covers soil formation, soil classification, physical and chemical properties of soil, soil fertility, and soil management techniques. The book also discusses how soil supports plant growth and sustainable agricultural practices.",
+  "image": "images/Fundamentals of Soil Science book image.webp",
+  "file": "EBook_Soil-Science_16.04.2020.pdf"
+},
+{
+  "title": "Mycology in Biotechnology",
+  "author": "C. J. Alexopoulos",
+  "department": "Biotechnology",
+  "date": "2013-03-01",
+  "description": "This book introduces the study of fungi and their importance in biotechnology. It covers fungal biology, structure, classification, and reproduction along with their applications in medicine, agriculture, and industrial biotechnology. The book also explains the role of fungi in fermentation, enzyme production, antibiotics, and environmental biotechnology.",
+  "image": "images/Mycology in Biotechnology Book Image.webp",
+  "file": "MD0859.pdf"
+},
+{
+  "title": "Generic Elective Studies",
+  "author": "Various Authors",
+  "department": "Biotechnology",
+  "date": "2020-03-01",
+  "description": "This book covers interdisciplinary subjects offered as generic elective courses for students from different departments. It introduces fundamental concepts from multiple fields such as technology, science, management, and innovation. The book helps students gain broad knowledge beyond their core discipline and develop analytical and problem-solving skills.",
+  "image": "images/Generic Elective Studies Book Image.webp",
+  "file": "GEZO-01.pdf"
+},
+{
+  "title": "Introduction to Biotechnology and Genetic Engineering",
+  "author": "A. J. Nair",
+  "department": "Biotechnology",
+  "date": "2010-03-01",
+  "description": "This book introduces the fundamental concepts of biotechnology and genetic engineering. It explains DNA technology, gene cloning, molecular biology techniques, recombinant DNA technology, and genetic modification. The book also discusses applications of biotechnology in medicine, agriculture, pharmaceuticals, and industrial biotechnology.",
+  "image": "images/Introduction to Biotechnology and Genetic Engineering Book Image.webp",
+  "file": "introduction-to-biotechnology-and-genetic-engineering-infinity-2008.pdf"
+},
+{
+  "title": "Principles and Process of Biotechnology",
+  "author": "Satyanarayana U.",
+  "department": "Biotechnology",
+  "date": "2012-03-01",
+  "description": "This book explains the basic principles and processes involved in biotechnology. It covers topics such as genetic engineering, cell culture techniques, fermentation technology, recombinant DNA technology, and bioprocess engineering. The book also highlights applications of biotechnology in healthcare, agriculture, pharmaceuticals, and industrial production.",
+  "image": "images/principles and process of biotechnology Book Image.webp",
+  "file": "principle and process.pdf"
+},
+{
+  "title": "Introduction to Plant Biotechnology",
+  "author": "H. S. Chawla",
+  "department": "Biotechnology",
+  "date": "2011-03-01",
+  "description": "This book introduces the basic concepts of plant biotechnology and its applications in modern agriculture and biological research. It covers topics such as plant tissue culture, genetic engineering in plants, molecular breeding, and crop improvement techniques. The book also explains how biotechnology is used to develop disease-resistant crops, increase agricultural productivity, and improve food quality.",
+  "image": "images/introduction to plant biotechnology book image.webp",
+  "file": "GPB 316 PLANT BIOTECHNOLOGY (2+1) - Online Study Material.pdf"
+},
+{
+  "title": "Bioinformatics",
+  "author": "Andreas D. Baxevanis, B. F. Francis Ouellette",
+  "department": "Biotechnology",
+  "date": "2005-03-01",
+  "description": "This book introduces the fundamentals of bioinformatics and its role in modern biological research. It covers topics such as biological databases, DNA and protein sequence analysis, genome analysis, computational biology, and data mining techniques used in life sciences. The book explains how computer science and information technology are applied to analyze biological data and support medical and genetic research.",
+  "image": "images/Bioinformatics Book Image.webp",
+  "file": "bioinfomatics.pdf"
+},
+{
+  "title": "Concepts in Stem Cell Research",
+  "author": "Christopher Scott",
+  "department": "Biotechnology",
+  "date": "2010-03-01",
+  "description": "This book explains the fundamental concepts of stem cell research and its applications in modern medicine and biotechnology. It covers topics such as stem cell biology, cell differentiation, regenerative medicine, tissue engineering, and therapeutic applications. The book also discusses ethical considerations and future possibilities of stem cell technology in disease treatment and medical research.",
+  "image": "images/Concepts in Stem Cell Research book image.webp",
+  "file": "SBT1403.pdf"
+},
+{
+  "title": "Pharmaceutical Biotechnology",
+  "author": "Oliver Kayser, Heribert Warzecha",
+  "department": "Biotechnology",
+  "date": "2004-03-01",
+  "description": "This book explains the application of biotechnology in the pharmaceutical industry. It covers topics such as drug discovery, recombinant DNA technology, biopharmaceutical production, vaccine development, and therapeutic proteins. The book also discusses modern biotechnology techniques used to develop safe and effective medicines for the treatment of various diseases.",
+  "image": "images/Pharmaceutical Biotechnology Book Image.webp",
+  "file": "SBTA1504.pdf"
+}
+]
