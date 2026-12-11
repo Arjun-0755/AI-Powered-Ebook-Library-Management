@@ -1,4 +1,4 @@
-# Arcadia Central — Enterprise Library & Digital E-Book Management Platform (v4.0)
+# Arcenna Central — Enterprise Library & Digital E-Book Management Platform (v4.0)
 
 [![Node.js](https://img.shields.io/badge/Node.js-v20.x-green.svg)](https://nodejs.org/)
 [![Express](https://img.shields.io/badge/Express-v5.x-blue.svg)](https://expressjs.com/)
